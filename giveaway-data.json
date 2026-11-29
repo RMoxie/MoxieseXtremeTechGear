@@ -1,50 +1,50 @@
 {
-  "updatedAt": "2026-11-28T20:09:57Z",
+  "updatedAt": "2026-11-29T20:35:42Z",
   "source": "Giveaway of the Day",
   "items": [
     {
       "category": "windows",
       "label": "Windows Software",
       "icon": "💻",
-      "title": "VidiFab Streaming Video Downloader 2.5.1 for Win",
-      "description": "Download Netflix, Disney+, Prime Video & more as MP4/MKV, ad-free and forever.",
-      "price": "$35.95 / month",
-      "url": "https://www.giveawayoftheday.com/vidifab-streaming-video-downloader-2-5-1-for-win/",
+      "title": "Focus Stacking Software 1.1",
+      "description": "Сombine a series of photos taken at different focus distances into one image.",
+      "price": "$9.99 / month",
+      "url": "https://www.giveawayoftheday.com/focus-stacking-softwar/",
       "categoryUrl": "https://www.giveawayoftheday.com/",
-      "image": "https://giveawayoftheday.com/wp-content/uploads/2026/04/6698ab327d25163e91877b254150216d.png"
+      "image": "https://giveawayoftheday.com/wp-content/uploads/2026/11/1c7a2e10c1d9e76912c96458e534401c.png"
     },
     {
       "category": "game",
       "label": "PC Game",
       "icon": "🎮",
-      "title": "Mosaics Galore. Glorious Journey",
-      "description": "The enchanted land needs your help once again!",
-      "price": "$4.99",
-      "url": "https://game.giveawayoftheday.com/mosaics-galore-glorious-journey-2/",
+      "title": "Mountain Crime: Requital",
+      "description": "Set yourself in the shoes of a real detective!",
+      "price": "$9.99",
+      "url": "https://game.giveawayoftheday.com/mountain-crime-requital-4/",
       "categoryUrl": "https://game.giveawayoftheday.com/",
-      "image": "https://giveawayoftheday.com/wp-content/uploads/2023/07/a2b9870846fa7b82957aedd941d9ffba.jpeg"
+      "image": "https://giveawayoftheday.com/wp-content/uploads/2022/06/575ce10902f1af333d131d3f22a4cc68.jpeg"
     },
     {
       "category": "android",
       "label": "Android App",
       "icon": "🤖",
-      "title": "Orbitrack",
-      "description": "Orbitrack is a brand-new, Augmented-Reality satellite tracker and spaceflight simulator!",
-      "price": "7.99",
-      "url": "https://android.giveawayoftheday.com/orbitrack/",
+      "title": "Sight Words",
+      "description": "Words that can not be sounded out or learned through the use of pictures and have to be learned by sight.",
+      "price": "1.99",
+      "url": "https://android.giveawayoftheday.com/sight-words/",
       "categoryUrl": "https://android.giveawayoftheday.com/",
-      "image": "https://android.giveawayoftheday.com/wp-content/plugins/gotd_googleplay_plugin/images/2025/03/com.southernstars.orbitrack_app_icon_1741021025.png"
+      "image": "https://android.giveawayoftheday.com/wp-content/plugins/gotd_googleplay_plugin/images/2023/12/com.november31.sight_wordsFull_app_icon_1701426733.png"
     },
     {
       "category": "iphone",
       "label": "iPhone & iPad App",
       "icon": "📱",
-      "title": "PDF Max 5 Pro",
-      "description": "An app designed for full-featured PDF annotating, form-filling and note-taking.",
-      "price": "$9.99",
-      "url": "https://iphone.giveawayoftheday.com/pdf-max-3-pro-read-annotate-edit-pdfs-fill-pdf-forms-2/",
+      "title": "Fotospot Road Trip Community",
+      "description": "Fotospot is your ultimate road trip companion!",
+      "price": "$4.99",
+      "url": "https://iphone.giveawayoftheday.com/fotospot-road-trip-community/",
       "categoryUrl": "https://iphone.giveawayoftheday.com/",
-      "image": "https://iphone.giveawayoftheday.com/wp-content/plugins/gotd_appstore_plugin/images/163/2026/11/552664144_app_icon_big_1795853216.jpg"
+      "image": "https://iphone.giveawayoftheday.com/wp-content/plugins/gotd_appstore_plugin/images/163/2026/10/1200952700_app_icon_big_1792243042.jpg"
     }
   ]
 }
