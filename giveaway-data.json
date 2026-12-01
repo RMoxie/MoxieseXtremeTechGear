@@ -1,50 +1,50 @@
 {
-  "updatedAt": "2026-11-29T20:35:42Z",
+  "updatedAt": "2026-12-01T02:16:18Z",
   "source": "Giveaway of the Day",
   "items": [
     {
       "category": "windows",
       "label": "Windows Software",
       "icon": "💻",
-      "title": "Focus Stacking Software 1.1",
-      "description": "Сombine a series of photos taken at different focus distances into one image.",
-      "price": "$9.99 / month",
-      "url": "https://www.giveawayoftheday.com/focus-stacking-softwar/",
+      "title": "iReaShare Android Manager 2.4.58",
+      "description": "Transfer and management software for Android phones and tablet.",
+      "price": "$29.95",
+      "url": "https://www.giveawayoftheday.com/ireashare-android-manager-2-4-58/",
       "categoryUrl": "https://www.giveawayoftheday.com/",
-      "image": "https://giveawayoftheday.com/wp-content/uploads/2026/11/1c7a2e10c1d9e76912c96458e534401c.png"
+      "image": "https://giveawayoftheday.com/wp-content/uploads/2024/10/31ea0e4406feb81a36d3b06ee344b95e.png"
     },
     {
       "category": "game",
       "label": "PC Game",
       "icon": "🎮",
-      "title": "Mountain Crime: Requital",
-      "description": "Set yourself in the shoes of a real detective!",
-      "price": "$9.99",
-      "url": "https://game.giveawayoftheday.com/mountain-crime-requital-4/",
+      "title": "Slug Hang",
+      "description": "Guide a little slug across a set of planks hanging high in the air.",
+      "price": "$5.00",
+      "url": "https://game.giveawayoftheday.com/slug-hang/",
       "categoryUrl": "https://game.giveawayoftheday.com/",
-      "image": "https://giveawayoftheday.com/wp-content/uploads/2022/06/575ce10902f1af333d131d3f22a4cc68.jpeg"
+      "image": "https://giveawayoftheday.com/wp-content/uploads/2026/11/eeb054582c1e0f35e720acaf14b637b9.jpg"
     },
     {
       "category": "android",
       "label": "Android App",
       "icon": "🤖",
-      "title": "Sight Words",
-      "description": "Words that can not be sounded out or learned through the use of pictures and have to be learned by sight.",
-      "price": "1.99",
-      "url": "https://android.giveawayoftheday.com/sight-words/",
+      "title": "Hidden Numbers PRO",
+      "description": "Hidden Numbers is an original educational Math game in which you will practice Math and counting numbers.",
+      "price": "2.49",
+      "url": "https://android.giveawayoftheday.com/hidden-numbers-pro/",
       "categoryUrl": "https://android.giveawayoftheday.com/",
-      "image": "https://android.giveawayoftheday.com/wp-content/plugins/gotd_googleplay_plugin/images/2023/12/com.november31.sight_wordsFull_app_icon_1701426733.png"
+      "image": "https://android.giveawayoftheday.com/wp-content/plugins/gotd_googleplay_plugin/images/2020/10/air.com.littlebigplay.games.hiddennumberspro_app_icon_1602326620.png"
     },
     {
       "category": "iphone",
       "label": "iPhone & iPad App",
       "icon": "📱",
-      "title": "Fotospot Road Trip Community",
-      "description": "Fotospot is your ultimate road trip companion!",
-      "price": "$4.99",
-      "url": "https://iphone.giveawayoftheday.com/fotospot-road-trip-community/",
+      "title": "FILCA - Vintage Film Camera",
+      "description": "35 film filters and cinematic effects bring your photos to life.",
+      "price": "$2.99",
+      "url": "https://iphone.giveawayoftheday.com/filca-slr-film-camera/",
       "categoryUrl": "https://iphone.giveawayoftheday.com/",
-      "image": "https://iphone.giveawayoftheday.com/wp-content/plugins/gotd_appstore_plugin/images/163/2026/10/1200952700_app_icon_big_1792243042.jpg"
+      "image": "https://iphone.giveawayoftheday.com/wp-content/plugins/gotd_appstore_plugin/images/163/2026/11/1436429074_app_icon_big_1796023032.jpg"
     }
   ]
 }
