@@ -1,28 +1,28 @@
 {
-  "updatedAt": "2026-12-01T02:16:18Z",
+  "updatedAt": "2026-12-02T10:56:54Z",
   "source": "Giveaway of the Day",
   "items": [
     {
       "category": "windows",
       "label": "Windows Software",
       "icon": "💻",
-      "title": "iReaShare Android Manager 2.4.58",
-      "description": "Transfer and management software for Android phones and tablet.",
-      "price": "$29.95",
-      "url": "https://www.giveawayoftheday.com/ireashare-android-manager-2-4-58/",
+      "title": "Coolmuster PDF to JPG Converter 2.5.3",
+      "description": "Transform your PDF files into stunning images.",
+      "price": "$15.95",
+      "url": "https://www.giveawayoftheday.com/coolmuster-pdf-to-jpg-converter-2-5-3/",
       "categoryUrl": "https://www.giveawayoftheday.com/",
-      "image": "https://giveawayoftheday.com/wp-content/uploads/2024/10/31ea0e4406feb81a36d3b06ee344b95e.png"
+      "image": "https://giveawayoftheday.com/wp-content/uploads/2023/07/5648edeea38c4ab6362b4e91ff7de2ee.png"
     },
     {
       "category": "game",
       "label": "PC Game",
       "icon": "🎮",
-      "title": "Slug Hang",
-      "description": "Guide a little slug across a set of planks hanging high in the air.",
+      "title": "Croc Farm Tycoon",
+      "description": "Build ponds and raise crocodiles on your own farm.",
       "price": "$5.00",
-      "url": "https://game.giveawayoftheday.com/slug-hang/",
+      "url": "https://game.giveawayoftheday.com/croc-farm-tycoon/",
       "categoryUrl": "https://game.giveawayoftheday.com/",
-      "image": "https://giveawayoftheday.com/wp-content/uploads/2026/11/eeb054582c1e0f35e720acaf14b637b9.jpg"
+      "image": "https://giveawayoftheday.com/wp-content/uploads/2026/11/25152a090737f09f2c962f3c84bbb578.avif"
     },
     {
       "category": "android",
@@ -39,12 +39,12 @@
       "category": "iphone",
       "label": "iPhone & iPad App",
       "icon": "📱",
-      "title": "FILCA - Vintage Film Camera",
-      "description": "35 film filters and cinematic effects bring your photos to life.",
-      "price": "$2.99",
-      "url": "https://iphone.giveawayoftheday.com/filca-slr-film-camera/",
+      "title": "Studies",
+      "description": "Studies is a flashcard app for the serious student.",
+      "price": "$4.99",
+      "url": "https://iphone.giveawayoftheday.com/studies/",
       "categoryUrl": "https://iphone.giveawayoftheday.com/",
-      "image": "https://iphone.giveawayoftheday.com/wp-content/plugins/gotd_appstore_plugin/images/163/2026/11/1436429074_app_icon_big_1796023032.jpg"
+      "image": "https://iphone.giveawayoftheday.com/wp-content/plugins/gotd_appstore_plugin/images/163/2026/12/986066259_app_icon_big_1796192880.jpg"
     }
   ]
 }
