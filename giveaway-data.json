@@ -1,50 +1,50 @@
 {
-  "updatedAt": "2026-12-02T10:56:54Z",
+  "updatedAt": "2026-12-03T15:05:13Z",
   "source": "Giveaway of the Day",
   "items": [
     {
       "category": "windows",
       "label": "Windows Software",
       "icon": "💻",
-      "title": "Coolmuster PDF to JPG Converter 2.5.3",
-      "description": "Transform your PDF files into stunning images.",
-      "price": "$15.95",
-      "url": "https://www.giveawayoftheday.com/coolmuster-pdf-to-jpg-converter-2-5-3/",
+      "title": "AnyVibe 3.0.0",
+      "description": "AI-Powered Audio Enhancer!",
+      "price": "$6.99 / month",
+      "url": "https://www.giveawayoftheday.com/anyvibe-3-0-0/",
       "categoryUrl": "https://www.giveawayoftheday.com/",
-      "image": "https://giveawayoftheday.com/wp-content/uploads/2023/07/5648edeea38c4ab6362b4e91ff7de2ee.png"
+      "image": "https://giveawayoftheday.com/wp-content/uploads/2026/03/3894644270295faad4bb4d6fce3d1c53.png"
     },
     {
       "category": "game",
       "label": "PC Game",
       "icon": "🎮",
-      "title": "Croc Farm Tycoon",
-      "description": "Build ponds and raise crocodiles on your own farm.",
+      "title": "Cube Drift Trails",
+      "description": "Guide a little cube across a path of floating tiles to reach the exit door.",
       "price": "$5.00",
-      "url": "https://game.giveawayoftheday.com/croc-farm-tycoon/",
+      "url": "https://game.giveawayoftheday.com/cube-drift-trails/",
       "categoryUrl": "https://game.giveawayoftheday.com/",
-      "image": "https://giveawayoftheday.com/wp-content/uploads/2026/11/25152a090737f09f2c962f3c84bbb578.avif"
+      "image": "https://giveawayoftheday.com/wp-content/uploads/2026/11/4b7c7fd926e4aab81fa9daf96debbafc.jpg"
     },
     {
       "category": "android",
       "label": "Android App",
       "icon": "🤖",
-      "title": "Hidden Numbers PRO",
-      "description": "Hidden Numbers is an original educational Math game in which you will practice Math and counting numbers.",
-      "price": "2.49",
-      "url": "https://android.giveawayoftheday.com/hidden-numbers-pro/",
+      "title": "Jewels Premium Match 3 Puzzles",
+      "description": "Explore the Fun with new fantastic levels, colorful jewels, and different puzzle types!",
+      "price": "4.99",
+      "url": "https://android.giveawayoftheday.com/jewels-premium-match-3-puzzles/",
       "categoryUrl": "https://android.giveawayoftheday.com/",
-      "image": "https://android.giveawayoftheday.com/wp-content/plugins/gotd_googleplay_plugin/images/2020/10/air.com.littlebigplay.games.hiddennumberspro_app_icon_1602326620.png"
+      "image": "https://android.giveawayoftheday.com/wp-content/plugins/gotd_googleplay_plugin/images/2023/12/com.avapuzzlesgames.jewelstreasures.match3_app_icon_1702292277.png"
     },
     {
       "category": "iphone",
       "label": "iPhone & iPad App",
       "icon": "📱",
-      "title": "Studies",
-      "description": "Studies is a flashcard app for the serious student.",
-      "price": "$4.99",
-      "url": "https://iphone.giveawayoftheday.com/studies/",
+      "title": "GrowSpot: Plant Care & Light (Lifetime Plus)",
+      "description": "GrowSpot is a plant care app that tells you whether a plant can thrive in the exact spot you have in mind!",
+      "price": "$59.99",
+      "url": "https://iphone.giveawayoftheday.com/growspot-plant-care-light/",
       "categoryUrl": "https://iphone.giveawayoftheday.com/",
-      "image": "https://iphone.giveawayoftheday.com/wp-content/plugins/gotd_appstore_plugin/images/163/2026/12/986066259_app_icon_big_1796192880.jpg"
+      "image": "https://iphone.giveawayoftheday.com/wp-content/plugins/gotd_appstore_plugin/images/163/2026/12/6780212433_app_icon_big_1796305608.jpg"
     }
   ]
 }
