@@ -1,50 +1,50 @@
 {
-  "updatedAt": "2026-12-03T15:05:13Z",
+  "updatedAt": "2026-12-04T20:54:18Z",
   "source": "Giveaway of the Day",
   "items": [
     {
       "category": "windows",
       "label": "Windows Software",
       "icon": "💻",
-      "title": "AnyVibe 3.0.0",
-      "description": "AI-Powered Audio Enhancer!",
-      "price": "$6.99 / month",
-      "url": "https://www.giveawayoftheday.com/anyvibe-3-0-0/",
+      "title": "Voice Silence Remover 1.5",
+      "description": "Automatically cut dead air and long pauses out of audio and video recordings.",
+      "price": "$7.50 / month",
+      "url": "https://www.giveawayoftheday.com/voice-silence-remover/",
       "categoryUrl": "https://www.giveawayoftheday.com/",
-      "image": "https://giveawayoftheday.com/wp-content/uploads/2026/03/3894644270295faad4bb4d6fce3d1c53.png"
+      "image": "https://giveawayoftheday.com/wp-content/uploads/2026/12/5e4b4adfbd5e3915a1989c1388a884f0.png"
     },
     {
       "category": "game",
       "label": "PC Game",
       "icon": "🎮",
-      "title": "Cube Drift Trails",
-      "description": "Guide a little cube across a path of floating tiles to reach the exit door.",
-      "price": "$5.00",
-      "url": "https://game.giveawayoftheday.com/cube-drift-trails/",
+      "title": "Asteroids Belt",
+      "description": "Put your reflexes and reaction time to the test!",
+      "price": "$0.99",
+      "url": "https://game.giveawayoftheday.com/asteroids-belt/",
       "categoryUrl": "https://game.giveawayoftheday.com/",
-      "image": "https://giveawayoftheday.com/wp-content/uploads/2026/11/4b7c7fd926e4aab81fa9daf96debbafc.jpg"
+      "image": "https://giveawayoftheday.com/wp-content/uploads/2026/11/219519ca2efd3b1d3bd0fefc8ad36a27.jpg"
     },
     {
       "category": "android",
       "label": "Android App",
       "icon": "🤖",
-      "title": "Jewels Premium Match 3 Puzzles",
-      "description": "Explore the Fun with new fantastic levels, colorful jewels, and different puzzle types!",
-      "price": "4.99",
-      "url": "https://android.giveawayoftheday.com/jewels-premium-match-3-puzzles/",
+      "title": "Equalizer - Bass Booster EQ",
+      "description": "Equalizer is an easy-to-use music equalizer with five-band equalizer, bass booster, 3D virtualizer, volume booster!",
+      "price": "2.99",
+      "url": "https://android.giveawayoftheday.com/equalizer-bass-booster-eq/",
       "categoryUrl": "https://android.giveawayoftheday.com/",
-      "image": "https://android.giveawayoftheday.com/wp-content/plugins/gotd_googleplay_plugin/images/2023/12/com.avapuzzlesgames.jewelstreasures.match3_app_icon_1702292277.png"
+      "image": "https://android.giveawayoftheday.com/wp-content/plugins/gotd_googleplay_plugin/images/2024/03/bass.equalizer.pro_app_icon_1709470255.png"
     },
     {
       "category": "iphone",
       "label": "iPhone & iPad App",
       "icon": "📱",
-      "title": "GrowSpot: Plant Care & Light (Lifetime Plus)",
-      "description": "GrowSpot is a plant care app that tells you whether a plant can thrive in the exact spot you have in mind!",
-      "price": "$59.99",
-      "url": "https://iphone.giveawayoftheday.com/growspot-plant-care-light/",
+      "title": "Drop The Chicken 2 The Circus",
+      "description": "Drop The Chicken is a fun filled, addictive and challenging puzzle game.",
+      "price": "$2.99",
+      "url": "https://iphone.giveawayoftheday.com/drop-the-chicken-2/",
       "categoryUrl": "https://iphone.giveawayoftheday.com/",
-      "image": "https://iphone.giveawayoftheday.com/wp-content/plugins/gotd_appstore_plugin/images/163/2026/12/6780212433_app_icon_big_1796305608.jpg"
+      "image": "https://iphone.giveawayoftheday.com/wp-content/plugins/gotd_appstore_plugin/images/163/2026/12/423722522_app_icon_big_1796366346.jpg"
     }
   ]
 }
