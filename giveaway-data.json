@@ -1,28 +1,28 @@
 {
-  "updatedAt": "2026-12-04T20:54:18Z",
+  "updatedAt": "2026-12-05T20:33:58Z",
   "source": "Giveaway of the Day",
   "items": [
     {
       "category": "windows",
       "label": "Windows Software",
       "icon": "💻",
-      "title": "Voice Silence Remover 1.5",
-      "description": "Automatically cut dead air and long pauses out of audio and video recordings.",
-      "price": "$7.50 / month",
-      "url": "https://www.giveawayoftheday.com/voice-silence-remover/",
+      "title": "GiMeSpace Desktop Extender 1D 1.4.6",
+      "description": "Expand your desktop without any limits!",
+      "price": "$15.00",
+      "url": "https://www.giveawayoftheday.com/desktop-extender-1d/",
       "categoryUrl": "https://www.giveawayoftheday.com/",
-      "image": "https://giveawayoftheday.com/wp-content/uploads/2026/12/5e4b4adfbd5e3915a1989c1388a884f0.png"
+      "image": "https://giveawayoftheday.com/wp-content/uploads/2022/04/05cc2c6b3ddb134c575aade3616badfe.png"
     },
     {
       "category": "game",
       "label": "PC Game",
       "icon": "🎮",
-      "title": "Asteroids Belt",
-      "description": "Put your reflexes and reaction time to the test!",
-      "price": "$0.99",
-      "url": "https://game.giveawayoftheday.com/asteroids-belt/",
+      "title": "Ballad of Solar",
+      "description": "Guide Solar and his band as they set out to stop the dark sorcerer Grogan!",
+      "price": "$6.99",
+      "url": "https://game.giveawayoftheday.com/ballad-of-solar-3/",
       "categoryUrl": "https://game.giveawayoftheday.com/",
-      "image": "https://giveawayoftheday.com/wp-content/uploads/2026/11/219519ca2efd3b1d3bd0fefc8ad36a27.jpg"
+      "image": "https://giveawayoftheday.com/wp-content/uploads/2024/01/6efeb3f6b37fffd08016ca9a4dbfc5c2.jpeg"
     },
     {
       "category": "android",
@@ -39,12 +39,12 @@
       "category": "iphone",
       "label": "iPhone & iPad App",
       "icon": "📱",
-      "title": "Drop The Chicken 2 The Circus",
-      "description": "Drop The Chicken is a fun filled, addictive and challenging puzzle game.",
-      "price": "$2.99",
-      "url": "https://iphone.giveawayoftheday.com/drop-the-chicken-2/",
+      "title": "Calculator Pro - Note Calculator",
+      "description": "Best calculator on your iPad and iPhone!",
+      "price": "$0.99",
+      "url": "https://iphone.giveawayoftheday.com/calculator-hd-pro-note-calculator/",
       "categoryUrl": "https://iphone.giveawayoftheday.com/",
-      "image": "https://iphone.giveawayoftheday.com/wp-content/plugins/gotd_appstore_plugin/images/163/2026/12/423722522_app_icon_big_1796366346.jpg"
+      "image": "https://iphone.giveawayoftheday.com/wp-content/plugins/gotd_appstore_plugin/images/163/2026/12/654444242_app_icon_big_1796455183.jpg"
     }
   ]
 }
