@@ -1,50 +1,50 @@
 {
-  "updatedAt": "2026-12-05T20:33:58Z",
+  "updatedAt": "2026-12-06T20:36:08Z",
   "source": "Giveaway of the Day",
   "items": [
     {
       "category": "windows",
       "label": "Windows Software",
       "icon": "💻",
-      "title": "GiMeSpace Desktop Extender 1D 1.4.6",
-      "description": "Expand your desktop without any limits!",
-      "price": "$15.00",
-      "url": "https://www.giveawayoftheday.com/desktop-extender-1d/",
+      "title": "ThunderSoft PC Optimizer 11.6.0",
+      "description": "Keep your computer in optimal condition at all times.",
+      "price": "$39.99",
+      "url": "https://www.giveawayoftheday.com/thundersoft-pc-optimizer-11-6-0/",
       "categoryUrl": "https://www.giveawayoftheday.com/",
-      "image": "https://giveawayoftheday.com/wp-content/uploads/2022/04/05cc2c6b3ddb134c575aade3616badfe.png"
+      "image": "https://giveawayoftheday.com/wp-content/uploads/2026/03/9212a71106ef9958e4d92f76e8b92fe4.png"
     },
     {
       "category": "game",
       "label": "PC Game",
       "icon": "🎮",
-      "title": "Ballad of Solar",
-      "description": "Guide Solar and his band as they set out to stop the dark sorcerer Grogan!",
+      "title": "The Snow Fable: Mystery of the Flame",
+      "description": "Embark on an adventure of breathtaking magic and boundless imagination!",
       "price": "$6.99",
-      "url": "https://game.giveawayoftheday.com/ballad-of-solar-3/",
+      "url": "https://game.giveawayoftheday.com/the-snow-fable-mystery-of-the-flame-2/",
       "categoryUrl": "https://game.giveawayoftheday.com/",
-      "image": "https://giveawayoftheday.com/wp-content/uploads/2024/01/6efeb3f6b37fffd08016ca9a4dbfc5c2.jpeg"
+      "image": "https://giveawayoftheday.com/wp-content/uploads/2025/05/4f91ef2a40ed52074798eb3ce334b29c.jpeg"
     },
     {
       "category": "android",
       "label": "Android App",
       "icon": "🤖",
-      "title": "Equalizer - Bass Booster EQ",
-      "description": "Equalizer is an easy-to-use music equalizer with five-band equalizer, bass booster, 3D virtualizer, volume booster!",
-      "price": "2.99",
-      "url": "https://android.giveawayoftheday.com/equalizer-bass-booster-eq/",
+      "title": "Jewels Premium Match 3 Puzzles",
+      "description": "Explore the Fun with new fantastic levels, colorful jewels, and different puzzle types!",
+      "price": "4.99",
+      "url": "https://android.giveawayoftheday.com/jewels-premium-match-3-puzzles/",
       "categoryUrl": "https://android.giveawayoftheday.com/",
-      "image": "https://android.giveawayoftheday.com/wp-content/plugins/gotd_googleplay_plugin/images/2024/03/bass.equalizer.pro_app_icon_1709470255.png"
+      "image": "https://android.giveawayoftheday.com/wp-content/plugins/gotd_googleplay_plugin/images/2023/12/com.avapuzzlesgames.jewelstreasures.match3_app_icon_1702292277.png"
     },
     {
       "category": "iphone",
       "label": "iPhone & iPad App",
       "icon": "📱",
-      "title": "Calculator Pro - Note Calculator",
-      "description": "Best calculator on your iPad and iPhone!",
-      "price": "$0.99",
-      "url": "https://iphone.giveawayoftheday.com/calculator-hd-pro-note-calculator/",
+      "title": "The Christmas Gift List",
+      "description": "The Christmas Gift List is an absolute must-have for the upcoming holiday season!",
+      "price": "$2.99",
+      "url": "https://iphone.giveawayoftheday.com/the-christmas-gift-list-holiday-shopping-list/",
       "categoryUrl": "https://iphone.giveawayoftheday.com/",
-      "image": "https://iphone.giveawayoftheday.com/wp-content/plugins/gotd_appstore_plugin/images/163/2026/12/654444242_app_icon_big_1796455183.jpg"
+      "image": "https://iphone.giveawayoftheday.com/wp-content/plugins/gotd_appstore_plugin/images/163/2026/11/755493890_app_icon_big_1793606755.jpg"
     }
   ]
 }
