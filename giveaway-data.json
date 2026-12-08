@@ -1,50 +1,50 @@
 {
-  "updatedAt": "2026-12-06T20:36:08Z",
+  "updatedAt": "2026-12-08T02:07:11Z",
   "source": "Giveaway of the Day",
   "items": [
     {
       "category": "windows",
       "label": "Windows Software",
       "icon": "💻",
-      "title": "ThunderSoft PC Optimizer 11.6.0",
-      "description": "Keep your computer in optimal condition at all times.",
+      "title": "MiniTool Video Converter 6.1",
+      "description": "Convert audio & video files within minutes.",
       "price": "$39.99",
-      "url": "https://www.giveawayoftheday.com/thundersoft-pc-optimizer-11-6-0/",
+      "url": "https://www.giveawayoftheday.com/minitool-video-converter-6-1/",
       "categoryUrl": "https://www.giveawayoftheday.com/",
-      "image": "https://giveawayoftheday.com/wp-content/uploads/2026/03/9212a71106ef9958e4d92f76e8b92fe4.png"
+      "image": "https://giveawayoftheday.com/wp-content/uploads/2026/06/d525c393d1728bff6fc9628c78ae6c10.png"
     },
     {
       "category": "game",
       "label": "PC Game",
       "icon": "🎮",
-      "title": "The Snow Fable: Mystery of the Flame",
-      "description": "Embark on an adventure of breathtaking magic and boundless imagination!",
-      "price": "$6.99",
-      "url": "https://game.giveawayoftheday.com/the-snow-fable-mystery-of-the-flame-2/",
+      "title": "Blade and Bow Depths 2",
+      "description": "Cross four different worlds from a crypt to a lava forge.",
+      "price": "$5.00",
+      "url": "https://game.giveawayoftheday.com/blade-and-bow-depths-2/",
       "categoryUrl": "https://game.giveawayoftheday.com/",
-      "image": "https://giveawayoftheday.com/wp-content/uploads/2025/05/4f91ef2a40ed52074798eb3ce334b29c.jpeg"
+      "image": "https://giveawayoftheday.com/wp-content/uploads/2026/11/7a2b891ec19959cafb505640ca6b6120.jpg"
     },
     {
       "category": "android",
       "label": "Android App",
       "icon": "🤖",
-      "title": "Jewels Premium Match 3 Puzzles",
-      "description": "Explore the Fun with new fantastic levels, colorful jewels, and different puzzle types!",
-      "price": "4.99",
-      "url": "https://android.giveawayoftheday.com/jewels-premium-match-3-puzzles/",
+      "title": "Spelling Test & Practice PRO",
+      "description": "Spelling Test is an educational puzzle game.",
+      "price": "1.99",
+      "url": "https://android.giveawayoftheday.com/spelling-test-practice-pro/",
       "categoryUrl": "https://android.giveawayoftheday.com/",
-      "image": "https://android.giveawayoftheday.com/wp-content/plugins/gotd_googleplay_plugin/images/2023/12/com.avapuzzlesgames.jewelstreasures.match3_app_icon_1702292277.png"
+      "image": "https://android.giveawayoftheday.com/wp-content/plugins/gotd_googleplay_plugin/images/2026/07/air.com.littlebigplay.games.premium.spellingtest_app_icon_1783072611.png"
     },
     {
       "category": "iphone",
       "label": "iPhone & iPad App",
       "icon": "📱",
-      "title": "The Christmas Gift List",
-      "description": "The Christmas Gift List is an absolute must-have for the upcoming holiday season!",
-      "price": "$2.99",
-      "url": "https://iphone.giveawayoftheday.com/the-christmas-gift-list-holiday-shopping-list/",
+      "title": "SynthMaster 2",
+      "description": "SynthMaster 2 supports native resolutions of various iPad devices.",
+      "price": "$0.99",
+      "url": "https://iphone.giveawayoftheday.com/synthmaster-2/",
       "categoryUrl": "https://iphone.giveawayoftheday.com/",
-      "image": "https://iphone.giveawayoftheday.com/wp-content/plugins/gotd_appstore_plugin/images/163/2026/11/755493890_app_icon_big_1793606755.jpg"
+      "image": "https://iphone.giveawayoftheday.com/wp-content/plugins/gotd_appstore_plugin/images/163/2026/12/1566704584_app_icon_big_1796632997.jpg"
     }
   ]
 }
