@@ -1,50 +1,50 @@
 {
-  "updatedAt": "2026-12-08T02:07:11Z",
+  "updatedAt": "2026-12-08T23:35:33Z",
   "source": "Giveaway of the Day",
   "items": [
     {
       "category": "windows",
       "label": "Windows Software",
       "icon": "💻",
-      "title": "MiniTool Video Converter 6.1",
-      "description": "Convert audio & video files within minutes.",
-      "price": "$39.99",
-      "url": "https://www.giveawayoftheday.com/minitool-video-converter-6-1/",
+      "title": "Coolmuster PDF to Word Converter 2.3.3",
+      "description": "Convert multiple PDFs to Word simultaneously.",
+      "price": "$15.95",
+      "url": "https://www.giveawayoftheday.com/coolmuster-pdf-to-word-converter-2-3-3-3/",
       "categoryUrl": "https://www.giveawayoftheday.com/",
-      "image": "https://giveawayoftheday.com/wp-content/uploads/2026/06/d525c393d1728bff6fc9628c78ae6c10.png"
+      "image": "https://giveawayoftheday.com/wp-content/uploads/2023/06/cb97ae0059038c9f04235d1032312005.png"
     },
     {
       "category": "game",
       "label": "PC Game",
       "icon": "🎮",
-      "title": "Blade and Bow Depths 2",
-      "description": "Cross four different worlds from a crypt to a lava forge.",
+      "title": "Lawn Defenders",
+      "description": "A cartoon style 3D defense of a garden against a horde of zombies.",
       "price": "$5.00",
-      "url": "https://game.giveawayoftheday.com/blade-and-bow-depths-2/",
+      "url": "https://game.giveawayoftheday.com/lawn-defenders/",
       "categoryUrl": "https://game.giveawayoftheday.com/",
-      "image": "https://giveawayoftheday.com/wp-content/uploads/2026/11/7a2b891ec19959cafb505640ca6b6120.jpg"
+      "image": "https://giveawayoftheday.com/wp-content/uploads/2026/12/073c6a80f191081c87ebb3e90a2eef80.jpg"
     },
     {
       "category": "android",
       "label": "Android App",
       "icon": "🤖",
-      "title": "Spelling Test & Practice PRO",
-      "description": "Spelling Test is an educational puzzle game.",
-      "price": "1.99",
-      "url": "https://android.giveawayoftheday.com/spelling-test-practice-pro/",
+      "title": "Cartoon Craft",
+      "description": "Orcs and Humans are facing the huge battle.",
+      "price": "$1.99",
+      "url": "https://android.giveawayoftheday.com/cartoon-craft/",
       "categoryUrl": "https://android.giveawayoftheday.com/",
-      "image": "https://android.giveawayoftheday.com/wp-content/plugins/gotd_googleplay_plugin/images/2026/07/air.com.littlebigplay.games.premium.spellingtest_app_icon_1783072611.png"
+      "image": "https://android.giveawayoftheday.com/wp-content/plugins/gotd_googleplay_plugin/images/2020/06/com.magmon.cartooncraft_app_icon_1593256854.png"
     },
     {
       "category": "iphone",
       "label": "iPhone & iPad App",
       "icon": "📱",
-      "title": "SynthMaster 2",
-      "description": "SynthMaster 2 supports native resolutions of various iPad devices.",
-      "price": "$0.99",
-      "url": "https://iphone.giveawayoftheday.com/synthmaster-2/",
+      "title": "Inflation Calculator",
+      "description": "Calculate the value of the dollar over time from 1800 to 2026.",
+      "price": "$3.99",
+      "url": "https://iphone.giveawayoftheday.com/inflation-calculator/",
       "categoryUrl": "https://iphone.giveawayoftheday.com/",
-      "image": "https://iphone.giveawayoftheday.com/wp-content/plugins/gotd_appstore_plugin/images/163/2026/12/1566704584_app_icon_big_1796632997.jpg"
+      "image": "https://iphone.giveawayoftheday.com/wp-content/plugins/gotd_appstore_plugin/images/163/2026/10/926713392_app_icon_big_1791487656.jpg"
     }
   ]
 }
