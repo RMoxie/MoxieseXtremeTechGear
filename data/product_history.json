@@ -1999,5 +1999,35 @@
       "https://www.amazon.com/dp/B0CCBN79JT?tag=rmoxie-20",
       "https://www.amazon.com/dp/B0HJ1YBGW1?tag=rmoxie-20"
     ]
+  },
+  "2026-12-09": {
+    "ai-hardware.html": [
+      "https://www.amazon.com/dp/B0FH2B479M?tag=rmoxie-20",
+      "https://www.amazon.com/dp/B0HJ4FH8PD?tag=rmoxie-20",
+      "https://www.amazon.com/dp/B0GVGFW7MB?tag=rmoxie-20"
+    ],
+    "audio-gear.html": [
+      "https://www.amazon.com/dp/B0H9LJCC81?tag=rmoxie-20"
+    ],
+    "camping-outdoors-equipment.html": [
+      "https://www.amazon.com/dp/B0FCNY23WW?tag=rmoxie-20"
+    ],
+    "ebike-gear.html": [
+      "https://www.amazon.com/dp/B0GHN1LQRH?tag=rmoxie-20"
+    ],
+    "home-safety-security.html": [
+      "https://www.amazon.com/dp/B0FDX26CNH?tag=rmoxie-20",
+      "https://www.amazon.com/dp/B0HHRZZFPH?tag=rmoxie-20",
+      "https://www.amazon.com/dp/B0HJ81NDN6?tag=rmoxie-20",
+      "https://www.amazon.com/dp/B0GFN4HXLQ?tag=rmoxie-20",
+      "https://www.amazon.com/dp/B09PZGHFWF?tag=rmoxie-20"
+    ],
+    "storage-gear/index.html": [
+      "https://www.amazon.com/dp/B01LQQHKZY?tag=rmoxie-20",
+      "https://www.amazon.com/dp/B07B4KXTQK?tag=rmoxie-20"
+    ],
+    "tech-gifts-under-50.html": [
+      "https://www.amazon.com/dp/B0B3R6YW2J?tag=rmoxie-20"
+    ]
   }
 }
