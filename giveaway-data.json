@@ -1,28 +1,28 @@
 {
-  "updatedAt": "2026-12-08T23:35:33Z",
+  "updatedAt": "2026-12-10T03:10:33Z",
   "source": "Giveaway of the Day",
   "items": [
     {
       "category": "windows",
       "label": "Windows Software",
       "icon": "💻",
-      "title": "Coolmuster PDF to Word Converter 2.3.3",
-      "description": "Convert multiple PDFs to Word simultaneously.",
-      "price": "$15.95",
-      "url": "https://www.giveawayoftheday.com/coolmuster-pdf-to-word-converter-2-3-3-3/",
+      "title": "ExplorerFocus 2.2.9",
+      "description": "Windows Explorer, without the noise.",
+      "price": "$38.50",
+      "url": "https://www.giveawayoftheday.com/explorerfocus-2/",
       "categoryUrl": "https://www.giveawayoftheday.com/",
-      "image": "https://giveawayoftheday.com/wp-content/uploads/2023/06/cb97ae0059038c9f04235d1032312005.png"
+      "image": "https://giveawayoftheday.com/wp-content/uploads/2026/11/3b5cd02e6e1bf4e3eb1dab6eeba2b502.png"
     },
     {
       "category": "game",
       "label": "PC Game",
       "icon": "🎮",
-      "title": "Lawn Defenders",
-      "description": "A cartoon style 3D defense of a garden against a horde of zombies.",
+      "title": "Monster Siege Goblins",
+      "description": "Lead an army against enemy towers that shoot at anyone who comes close.",
       "price": "$5.00",
-      "url": "https://game.giveawayoftheday.com/lawn-defenders/",
+      "url": "https://game.giveawayoftheday.com/monster-siege-goblins/",
       "categoryUrl": "https://game.giveawayoftheday.com/",
-      "image": "https://giveawayoftheday.com/wp-content/uploads/2026/12/073c6a80f191081c87ebb3e90a2eef80.jpg"
+      "image": "https://giveawayoftheday.com/wp-content/uploads/2026/12/6f9ed275a9d70b2216ef0d37e58a9189.jpg"
     },
     {
       "category": "android",
@@ -30,7 +30,7 @@
       "icon": "🤖",
       "title": "Cartoon Craft",
       "description": "Orcs and Humans are facing the huge battle.",
-      "price": "$1.99",
+      "price": "1.99",
       "url": "https://android.giveawayoftheday.com/cartoon-craft/",
       "categoryUrl": "https://android.giveawayoftheday.com/",
       "image": "https://android.giveawayoftheday.com/wp-content/plugins/gotd_googleplay_plugin/images/2020/06/com.magmon.cartooncraft_app_icon_1593256854.png"
@@ -39,12 +39,12 @@
       "category": "iphone",
       "label": "iPhone & iPad App",
       "icon": "📱",
-      "title": "Inflation Calculator",
-      "description": "Calculate the value of the dollar over time from 1800 to 2026.",
-      "price": "$3.99",
-      "url": "https://iphone.giveawayoftheday.com/inflation-calculator/",
+      "title": "Jazz Drummer: Swing Drums",
+      "description": "Jazz Drummer gives you three jazz drummers, and no two choruses are alike.",
+      "price": "$17.99",
+      "url": "https://iphone.giveawayoftheday.com/jazz-drummer-swing-drums/",
       "categoryUrl": "https://iphone.giveawayoftheday.com/",
-      "image": "https://iphone.giveawayoftheday.com/wp-content/plugins/gotd_appstore_plugin/images/163/2026/10/926713392_app_icon_big_1791487656.jpg"
+      "image": "https://iphone.giveawayoftheday.com/wp-content/plugins/gotd_appstore_plugin/images/163/2026/12/1488448057_app_icon_big_1796806712.jpg"
     }
   ]
 }
