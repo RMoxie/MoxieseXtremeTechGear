@@ -1,50 +1,50 @@
 {
-  "updatedAt": "2026-12-10T03:10:33Z",
+  "updatedAt": "2026-12-11T05:54:53Z",
   "source": "Giveaway of the Day",
   "items": [
     {
       "category": "windows",
       "label": "Windows Software",
       "icon": "💻",
-      "title": "ExplorerFocus 2.2.9",
-      "description": "Windows Explorer, without the noise.",
-      "price": "$38.50",
-      "url": "https://www.giveawayoftheday.com/explorerfocus-2/",
+      "title": "Geekersoft Watermark Remover 3.12.20",
+      "description": "Fast get rid of anything in video and image at your will!",
+      "price": "$19.99",
+      "url": "https://www.giveawayoftheday.com/geekersoft-watermark-remover-2/",
       "categoryUrl": "https://www.giveawayoftheday.com/",
-      "image": "https://giveawayoftheday.com/wp-content/uploads/2026/11/3b5cd02e6e1bf4e3eb1dab6eeba2b502.png"
+      "image": "https://giveawayoftheday.com/wp-content/uploads/2025/03/44b71d625aa9566e60366a3554835ff4.png"
     },
     {
       "category": "game",
       "label": "PC Game",
       "icon": "🎮",
-      "title": "Monster Siege Goblins",
-      "description": "Lead an army against enemy towers that shoot at anyone who comes close.",
+      "title": "Petal Pairs Mahjong",
+      "description": "Clear the whole board by finding pairs of matching tiles.",
       "price": "$5.00",
-      "url": "https://game.giveawayoftheday.com/monster-siege-goblins/",
+      "url": "https://game.giveawayoftheday.com/petal-pairs-mahjong/",
       "categoryUrl": "https://game.giveawayoftheday.com/",
-      "image": "https://giveawayoftheday.com/wp-content/uploads/2026/12/6f9ed275a9d70b2216ef0d37e58a9189.jpg"
+      "image": "https://giveawayoftheday.com/wp-content/uploads/2026/12/1ff6faadc71cdfaac641d85bb8932bc8.jpg"
     },
     {
       "category": "android",
       "label": "Android App",
       "icon": "🤖",
-      "title": "Cartoon Craft",
-      "description": "Orcs and Humans are facing the huge battle.",
-      "price": "1.99",
-      "url": "https://android.giveawayoftheday.com/cartoon-craft/",
+      "title": "Trivia Master - Quiz Games",
+      "description": "Trivia master is a multiple choice quiz game.",
+      "price": "4.49",
+      "url": "https://android.giveawayoftheday.com/trivia-master-quiz-games/",
       "categoryUrl": "https://android.giveawayoftheday.com/",
-      "image": "https://android.giveawayoftheday.com/wp-content/plugins/gotd_googleplay_plugin/images/2020/06/com.magmon.cartooncraft_app_icon_1593256854.png"
+      "image": "https://android.giveawayoftheday.com/wp-content/plugins/gotd_googleplay_plugin/images/2021/07/com.eggies.triviamaster_app_icon_1625724567.png"
     },
     {
       "category": "iphone",
       "label": "iPhone & iPad App",
       "icon": "📱",
-      "title": "Jazz Drummer: Swing Drums",
-      "description": "Jazz Drummer gives you three jazz drummers, and no two choruses are alike.",
-      "price": "$17.99",
-      "url": "https://iphone.giveawayoftheday.com/jazz-drummer-swing-drums/",
+      "title": "Rotaeno",
+      "description": "Rotaeno is a heart-pounding, thumb-tapping, wrist-flicking rhythm game that fully utilizes your device's gyroscope.",
+      "price": "$2.99",
+      "url": "https://iphone.giveawayoftheday.com/rotaeno/",
       "categoryUrl": "https://iphone.giveawayoftheday.com/",
-      "image": "https://iphone.giveawayoftheday.com/wp-content/plugins/gotd_appstore_plugin/images/163/2026/12/1488448057_app_icon_big_1796806712.jpg"
+      "image": "https://iphone.giveawayoftheday.com/wp-content/plugins/gotd_appstore_plugin/images/163/2026/05/1614771445_app_icon_big_1780040951.jpg"
     }
   ]
 }
