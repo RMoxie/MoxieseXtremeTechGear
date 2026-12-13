@@ -1,28 +1,28 @@
 {
-  "updatedAt": "2026-12-12T05:54:07Z",
+  "updatedAt": "2026-12-13T04:32:11Z",
   "source": "Giveaway of the Day",
   "items": [
     {
       "category": "windows",
       "label": "Windows Software",
       "icon": "💻",
-      "title": "Christmas Mega Giveaway 2026",
-      "description": "Get 26+ AI and media software for free as holiday gift!",
-      "price": "$1.340",
-      "url": "https://www.giveawayoftheday.com/videoproc-christmas-advent-calendar/",
+      "title": "Word Password Recovery 1.2",
+      "description": "Recover and apply lost passwords for documents.",
+      "price": "$7.49",
+      "url": "https://www.giveawayoftheday.com/word-password-recovery-2/",
       "categoryUrl": "https://www.giveawayoftheday.com/",
-      "image": "https://giveawayoftheday.com/wp-content/uploads/2026/12/ffd87961e34c2adc3d05c275d5bb7855.png"
+      "image": "https://giveawayoftheday.com/wp-content/uploads/2026/12/54ab40ad2f3701ad48395b64b69c22e3.png"
     },
     {
       "category": "game",
       "label": "PC Game",
       "icon": "🎮",
-      "title": "Bee Empire",
-      "description": "Protect a big family of cheery little bees from the evil hornets’ invasions.",
-      "price": "$0.99",
-      "url": "https://game.giveawayoftheday.com/bee-empire/",
+      "title": "Solitaire Game Christmas",
+      "description": "Christmas is a time for fun winter games: throwing snowballs and… Solitaire!",
+      "price": "$14.99",
+      "url": "https://game.giveawayoftheday.com/solitaire-game-christmas/",
       "categoryUrl": "https://game.giveawayoftheday.com/",
-      "image": "https://giveawayoftheday.com/wp-content/uploads/2026/12/883aa10593dc69d3d76996152dfb66e2.jpg"
+      "image": "https://giveawayoftheday.com/wp-content/uploads/2026/12/5b78ac6fcb57a98384e4d4e5e42be4f2.jpg"
     },
     {
       "category": "android",
@@ -39,12 +39,12 @@
       "category": "iphone",
       "label": "iPhone & iPad App",
       "icon": "📱",
-      "title": "Amperes - battery charge info",
-      "description": "Amperes will allow you to measure the charging speed of your battery.",
-      "price": "$2.99",
-      "url": "https://iphone.giveawayoftheday.com/amperes-battery-charge-info/",
+      "title": "Coloring Watch",
+      "description": "Coloring Watch gives you a full coloring experience on your Apple Watch.",
+      "price": "$1.99",
+      "url": "https://iphone.giveawayoftheday.com/coloring-watch/",
       "categoryUrl": "https://iphone.giveawayoftheday.com/",
-      "image": "https://iphone.giveawayoftheday.com/wp-content/plugins/gotd_appstore_plugin/images/163/2026/12/1245475416_app_icon_big_1796971976.jpg"
+      "image": "https://iphone.giveawayoftheday.com/wp-content/plugins/gotd_appstore_plugin/images/163/2020/03/1465582821_app_icon_big_1583133421.jpg"
     }
   ]
 }
