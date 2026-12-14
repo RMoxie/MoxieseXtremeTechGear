@@ -249,10 +249,33 @@
   .notice{background:#fff7ed;border:1px solid var(--line);border-left:5px solid var(--orange);border-radius:var(--radius);padding:18px;margin-top:30px}
 </style>
 <style id="moxie-theme">
-  /* Light/dark switch (added Dec 13, 2026). Default = current dark navy look. */
+  /* Light/dark switch (added Dec 13, 2026; dark made fully dark Dec 14, 2026).
+     Default = dark navy, whole page. Light = white header/hero, light content. */
   .theme-toggle{margin-left:10px;display:inline-flex;align-items:center;gap:7px;background:transparent;border:1.5px solid #35507a;color:#dbe4f2;font:inherit;font-weight:700;font-size:.92rem;padding:9px 14px;border-radius:999px;cursor:pointer;min-height:44px}
   .theme-toggle:hover{border-color:var(--orange);color:#fff}
   .theme-toggle:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+  /* Dark (default): flip the content variables so the whole page is dark */
+  html:not([data-theme="light"]){color-scheme:dark;--paper:#0b1526;--card:#12233f;--ink:#eef2f8;--muted:#aebdd2;--line:#263d63;--orange-soft:#3d2712;--orange-dark:#ff9a4d}
+  html:not([data-theme="light"]) .eyebrow{color:#ffb27a}
+  html:not([data-theme="light"]) .hero .eyebrow{color:var(--orange)}
+  html:not([data-theme="light"]) .tag{color:#ffb27a}
+  html:not([data-theme="light"]) .points .n,html:not([data-theme="light"]) .step .n{color:#ffb27a}
+  html:not([data-theme="light"]) .prod .specs,html:not([data-theme="light"]) .specs{color:#ff9a4d}
+  html:not([data-theme="light"]) .prod .badge{background:var(--orange-soft)}
+  html:not([data-theme="light"]) .chip{background:var(--card);color:var(--ink)}
+  html:not([data-theme="light"]) .chip[aria-pressed="true"]{background:var(--orange);color:#161616;border-color:var(--orange)}
+  html:not([data-theme="light"]) .tabs a,html:not([data-theme="light"]) .tabs span,html:not([data-theme="light"]) .computer-tabs a,html:not([data-theme="light"]) .computer-tabs span,html:not([data-theme="light"]) .portable-tabs a,html:not([data-theme="light"]) .portable-tabs span{background:var(--card);color:var(--ink)}
+  html:not([data-theme="light"]) .lane-links a,html:not([data-theme="light"]) .dir-group a,html:not([data-theme="light"]) .breadcrumb a{color:#c9d4e6}
+  html:not([data-theme="light"]) td,html:not([data-theme="light"]) .guide-list,html:not([data-theme="light"]) .checklist,html:not([data-theme="light"]) .checklist li,html:not([data-theme="light"]) .decision-box ul,html:not([data-theme="light"]) .plan-list,html:not([data-theme="light"]) main section p,html:not([data-theme="light"]) main section li,html:not([data-theme="light"]) main .container p,html:not([data-theme="light"]) main .container li{color:#c9d4e6}
+  html:not([data-theme="light"]) td:first-child{color:var(--ink)}
+  html:not([data-theme="light"]) .product-card p,html:not([data-theme="light"]) .dive-card p,html:not([data-theme="light"]) .scooter-card p,html:not([data-theme="light"]) .setup-card p,html:not([data-theme="light"]) .setup-card ul,html:not([data-theme="light"]) .label-row{color:var(--muted)}
+  html:not([data-theme="light"]) .compare-table,html:not([data-theme="light"]) .compare-wrap,html:not([data-theme="light"]) .computer-table,html:not([data-theme="light"]) .guide-table,html:not([data-theme="light"]) .owner-note,html:not([data-theme="light"]) .label-guide,html:not([data-theme="light"]) .panel,html:not([data-theme="light"]) .faq details{background:var(--card)}
+  html:not([data-theme="light"]) .decision-box,html:not([data-theme="light"]) .trust-note,html:not([data-theme="light"]) .buyer-note,html:not([data-theme="light"]) .notice,html:not([data-theme="light"]) .caution,html:not([data-theme="light"]) .auto-note{background:#2a1e0f}
+  html:not([data-theme="light"]) .auto-card .tag,html:not([data-theme="light"]) .bike-card .label,html:not([data-theme="light"]) .gear-card .label{background:var(--orange-soft)}
+  html:not([data-theme="light"]) .offers-band,html:not([data-theme="light"]) .callout{border:1px solid var(--line)}
+  html:not([data-theme="light"]) footer{border-top:1px solid var(--line)}
+  
+  /* Light mode */
   html[data-theme="light"] body{background:#fbfcfd}
   html[data-theme="light"] .theme-toggle{border-color:var(--line);color:var(--ink);background:#fff}
   html[data-theme="light"] .theme-toggle:hover{border-color:var(--orange);color:var(--orange-dark)}
