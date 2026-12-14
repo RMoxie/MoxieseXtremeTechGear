@@ -90,6 +90,7 @@
   /* Lane cards */
   .lanes{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
   @media (max-width:1100px){.lanes{grid-template-columns:repeat(2,1fr)}}
+  @media (max-width:1100px){.products,.guides,.directory{grid-template-columns:repeat(2,1fr)}}
   .lane{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
   .lane[hidden]{display:none}
   .lane-img{position:relative;aspect-ratio:16/10;overflow:hidden;background:#dfe6ee}
@@ -115,7 +116,7 @@
   .points .arr{color:var(--orange);font-size:1.2rem;padding-top:4px}
 
   /* Products */
-  .products{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:26px}
+  .products{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:26px}
   .prod{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:14px 14px 20px;display:flex;flex-direction:column}
   .prod-img{border-radius:10px;overflow:hidden;aspect-ratio:4/3;background:#eef1f5}
   .prod-img img{width:100%;height:100%;object-fit:cover}
@@ -128,7 +129,7 @@
   .fineprint{color:var(--muted);font-size:.92rem;margin:18px 0 0}
 
   /* Directory */
-  .directory{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:26px}
+  .directory{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:26px}
   .dir-group{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
   .dir-group h3{font-family:"Oswald",sans-serif;font-size:1.3rem;font-weight:600;margin:0 0 4px}
   .dir-group p{color:var(--muted);margin:0 0 10px;font-size:.98rem}
@@ -163,7 +164,7 @@
   .contact-card p{color:var(--muted);margin:0}
 
   /* Guides */
-  .guides{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:26px}
+  .guides{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:26px}
   .guide{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;text-decoration:none;display:flex;flex-direction:column}
   .guide img{aspect-ratio:16/9;width:100%;object-fit:cover}
   .guide-body{padding:16px 18px 20px}
@@ -427,10 +428,8 @@ document.addEventListener('DOMContentLoaded',function(){
           <li><a href="monitors-docks-desk-setup.html">Monitors &amp; Docks <span class="arr" aria-hidden="true">↗</span></a></li>
           <li><a href="gaming-setup.html">Gaming Setup <span class="arr" aria-hidden="true">↗</span></a></li>
           <li><a href="ai-hardware.html">AI Hardware <span class="arr" aria-hidden="true">↗</span></a></li>
-          <li><a href="drones.html">Drones <span class="arr" aria-hidden="true">↗</span></a></li>
           <li><a href="tech-gifts-under-50.html">Tech Gifts Under $50 <span class="arr" aria-hidden="true">↗</span></a></li>
           <li><a href="audio-gear.html">Audio Gear <span class="arr" aria-hidden="true">↗</span></a></li>
-          <li><a href="mobile-power.html">Mobile Power <span class="arr" aria-hidden="true">↗</span></a></li>
         </ul>
       </div>
       <div class="dir-group">
@@ -441,6 +440,7 @@ document.addEventListener('DOMContentLoaded',function(){
           <li><a href="smart-home.html">Smart Home <span class="arr" aria-hidden="true">↗</span></a></li>
           <li><a href="cozy-home-tech.html">Cozy Home Tech <span class="arr" aria-hidden="true">↗</span></a></li>
           <li><a href="home-networking-security.html">Home Networking <span class="arr" aria-hidden="true">↗</span></a></li>
+          <li><a href="special-picks.html">Special Picks <span class="arr" aria-hidden="true">↗</span></a></li>
         </ul>
       </div>
       <div class="dir-group">
@@ -452,19 +452,27 @@ document.addEventListener('DOMContentLoaded',function(){
           <li><a href="camping-outdoors-equipment.html">Camping &amp; Outdoors <span class="arr" aria-hidden="true">↗</span></a></li>
           <li><a href="mens-outdoor-apparel.html">Men's Outdoor Apparel <span class="arr" aria-hidden="true">↗</span></a></li>
           <li><a href="womens-outdoor-apparel.html">Women's Outdoor Apparel <span class="arr" aria-hidden="true">↗</span></a></li>
-          <li><a href="ebatteries.html">E-Batteries <span class="arr" aria-hidden="true">↗</span></a></li>
-          <li><a href="ebike-gear.html">E-Bike Gear <span class="arr" aria-hidden="true">↗</span></a></li>
-          <li><a href="best-electric-bikes.html">Best Electric Bikes <span class="arr" aria-hidden="true">↗</span></a></li>
           <li><a href="automotive-emergency.html">Automotive Emergency <span class="arr" aria-hidden="true">↗</span></a></li>
+          <li><a href="scuba-diving/index.html">Scuba Diving <span class="arr" aria-hidden="true">↗</span></a></li>
           <li><a href="cable-management.html">Cable Management <span class="arr" aria-hidden="true">↗</span></a></li>
           <li><a href="coding-gear/index.html">Coding Gear <span class="arr" aria-hidden="true">↗</span></a></li>
           <li><a href="desktop-systems/index.html">Desktop Systems <span class="arr" aria-hidden="true">↗</span></a></li>
           <li><a href="portable-computers/index.html">Portable Computers <span class="arr" aria-hidden="true">↗</span></a></li>
           <li><a href="storage-gear/index.html">Storage Gear <span class="arr" aria-hidden="true">↗</span></a></li>
-          <li><a href="scuba-diving/index.html">Scuba Diving <span class="arr" aria-hidden="true">↗</span></a></li>
-          <li><a href="special-picks.html">Special Picks <span class="arr" aria-hidden="true">↗</span></a></li>
         </ul>
       </div>
+      <div class="dir-group">
+        <h3>Ride &amp; fly</h3>
+        <p>Drones, e-bikes, and the batteries that power them.</p>
+        <ul>
+          <li><a href="drones.html">Drones <span class="arr" aria-hidden="true">↗</span></a></li>
+          <li><a href="best-electric-bikes.html">Best Electric Bikes <span class="arr" aria-hidden="true">↗</span></a></li>
+          <li><a href="ebike-gear.html">E-Bike Gear <span class="arr" aria-hidden="true">↗</span></a></li>
+          <li><a href="ebatteries.html">E-Batteries <span class="arr" aria-hidden="true">↗</span></a></li>
+          <li><a href="mobile-power.html">Mobile Power <span class="arr" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </div>
+    
     </div>
   </div>
 </section>
@@ -534,6 +542,13 @@ document.addEventListener('DOMContentLoaded',function(){
         <p>4K HDR video, 38-minute flight time, up to 10 km video transmission, vertical shooting, and GPS auto return.</p>
         <a class="shop" href="https://www.amazon.com/dp/B0BL3NZT5D?tag=rmoxie-20" target="_blank" rel="sponsored noopener noreferrer">Shop on Amazon <span aria-hidden="true">↗</span></a>
       </article>
+      <article class="prod">
+        <div class="prod-img"><img src="B07PBD6J2W.jpg" alt="Holy Stone HS210 Mini Drone" loading="lazy"></div>
+        <span class="tag">Drones</span>
+        <h3>Holy Stone HS210 Mini Drone</h3>
+        <p>A tiny indoor flyer that&rsquo;s nearly indestructible &mdash; toss to launch, auto-hover, and 3D flips, with three batteries in the box.</p>
+        <a class="shop" href="https://www.amazon.com/dp/B07PBD6J2W?tag=rmoxie-20" target="_blank" rel="sponsored noopener noreferrer">Shop on Amazon <span aria-hidden="true">↗</span></a>
+      </article>
     </div>
 
     <p class="fineprint">Anything you buy after following a product link supports the site, at no extra cost to you. As an Amazon Associate I earn from qualifying purchases. Prices and availability checked December 11, 2026. Amazon's price at checkout is always the one that counts.</p>
@@ -575,6 +590,15 @@ document.addEventListener('DOMContentLoaded',function(){
           <h3>Drone 101 — Start Here</h3>
           <p>Beginner drone know-how: what the specs mean, what to buy first, and how to fly with confidence.</p>
           <span class="go">Learn the ropes →</span>
+        </div>
+      </a>
+      <a class="guide" href="smart-home-101.html">
+        <img src="pic-home-hue.jpg" alt="Smart lights glowing in a cozy living room" loading="lazy">
+        <div class="guide-body">
+          <p class="eyebrow">Home tech</p>
+          <h3>Smart Home 101</h3>
+          <p>Hubs and languages in plain English, picking one ecosystem, and the room-by-room order that works.</p>
+          <span class="go">Start small →</span>
         </div>
       </a>
     </div>
