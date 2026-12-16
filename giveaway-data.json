@@ -1,28 +1,28 @@
 {
-  "updatedAt": "2026-12-16T05:58:25Z",
+  "updatedAt": "2026-12-16T21:07:32Z",
   "source": "Giveaway of the Day",
   "items": [
     {
       "category": "windows",
       "label": "Windows Software",
       "icon": "💻",
-      "title": "AOMEI 2026 Christmas & New Year Carnival Giveaway",
-      "description": "Useful products as holiday gifts to solve different tech problems for free!",
-      "price": "$1.213",
-      "url": "https://www.giveawayoftheday.com/aomei-2026-christmas-new-year-carnival-giveaway/",
+      "title": "360 Total Security 12.0 Premium",
+      "description": "Protect your security and privacy!",
+      "price": "$19.99",
+      "url": "https://www.giveawayoftheday.com/360-total-security/",
       "categoryUrl": "https://www.giveawayoftheday.com/",
-      "image": "https://giveawayoftheday.com/wp-content/uploads/2026/12/dc9d6b2bbd23c5cdc03132df18a0bb7d.png"
+      "image": "https://giveawayoftheday.com/wp-content/uploads/2026/10/4f1a930f15b577bc31a8e0ec60256174.png"
     },
     {
       "category": "game",
       "label": "PC Game",
       "icon": "🎮",
-      "title": "Runesort Tables",
-      "description": "sort the runes so that every table holds only one kind.",
+      "title": "Flag Postcards Quiz",
+      "description": "Fly around the world and test how well you know national flags.",
       "price": "$5.00",
-      "url": "https://game.giveawayoftheday.com/runesort-tables/",
+      "url": "https://game.giveawayoftheday.com/flag-postcards-quiz/",
       "categoryUrl": "https://game.giveawayoftheday.com/",
-      "image": "https://giveawayoftheday.com/wp-content/uploads/2026/12/b7d54681f46948e0e69705d797d16e3e.png"
+      "image": "https://giveawayoftheday.com/wp-content/uploads/2026/12/8d89ba29cae84566232a6a713133b7ca.png"
     },
     {
       "category": "android",
@@ -39,12 +39,12 @@
       "category": "iphone",
       "label": "iPhone & iPad App",
       "icon": "📱",
-      "title": "PDF Reader Pro Edition®",
-      "description": "The most powerful PDF reader, carefully designed and optimized specially for the iOS.",
-      "price": "$1.99",
-      "url": "https://iphone.giveawayoftheday.com/pdf-reader-pro-edition/",
+      "title": "iziCast",
+      "description": "iziCast turns your iPhone and iPad into a radio studio.",
+      "price": "$12.99",
+      "url": "https://iphone.giveawayoftheday.com/izicast/",
       "categoryUrl": "https://iphone.giveawayoftheday.com/",
-      "image": "https://iphone.giveawayoftheday.com/wp-content/plugins/gotd_appstore_plugin/images/163/2026/10/364502063_app_icon_big_1792132189.jpg"
+      "image": "https://iphone.giveawayoftheday.com/wp-content/plugins/gotd_appstore_plugin/images/163/2026/12/1462571191_app_icon_big_1797408762.jpg"
     }
   ]
 }
