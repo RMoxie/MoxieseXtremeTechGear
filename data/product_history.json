@@ -2294,5 +2294,36 @@
       "https://www.amazon.com/dp/B0F998HYS5?tag=rmoxie-20",
       "https://www.amazon.com/dp/B0BP7JJWHC?tag=rmoxie-20"
     ]
+  },
+  "2026-12-16": {
+    "ai-hardware.html": [
+      "https://www.amazon.com/dp/B0HVW2D8XR?tag=rmoxie-20",
+      "https://www.amazon.com/dp/B0GFWCTD3K?tag=rmoxie-20"
+    ],
+    "drones.html": [
+      "https://www.amazon.com/dp/B0HGFQR16T?tag=rmoxie-20",
+      "https://www.amazon.com/dp/B0HG96VFSN?tag=rmoxie-20",
+      "https://www.amazon.com/dp/B0B91W4Y4P?tag=rmoxie-20",
+      "https://www.amazon.com/dp/B0DT157PML?tag=rmoxie-20",
+      "https://www.amazon.com/dp/B0C1N7Z2ND?tag=rmoxie-20"
+    ],
+    "ebike-gear.html": [
+      "https://www.amazon.com/dp/B0FN768FWT?tag=rmoxie-20",
+      "https://www.amazon.com/dp/B0FHW3682R?tag=rmoxie-20",
+      "https://www.amazon.com/dp/B0FCMTB86X?tag=rmoxie-20",
+      "https://www.amazon.com/dp/B0H6M5H7F2?tag=rmoxie-20"
+    ],
+    "gaming-setup.html": [
+      "https://www.amazon.com/dp/B0BZV3FDK5?tag=rmoxie-20"
+    ],
+    "home-safety-security.html": [
+      "https://www.amazon.com/dp/B08MQ3J5DP?tag=rmoxie-20"
+    ],
+    "scuba-diving/index.html": [
+      "https://www.amazon.com/dp/B0FL1YZK8G?tag=rmoxie-20"
+    ],
+    "storage-gear/index.html": [
+      "https://www.amazon.com/dp/B07X3RBTQT?tag=rmoxie-20"
+    ]
   }
 }
