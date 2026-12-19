@@ -1,50 +1,50 @@
 {
-  "updatedAt": "2026-12-18T17:43:46Z",
+  "updatedAt": "2026-12-19T17:08:20Z",
   "source": "Giveaway of the Day",
   "items": [
     {
       "category": "windows",
       "label": "Windows Software",
       "icon": "💻",
-      "title": "Coolmuster PDF Creator Pro 2.7.3",
-      "description": "Convert all similar or related files into a large PDF file.",
+      "title": "Leawo DVD Ripper 13.0.2.0",
+      "description": "Convert DVD to Video/Audio in 180+ formats!",
       "price": "$29.95",
-      "url": "https://www.giveawayoftheday.com/coolmuster-pdf-creator-pro-2-7-3-2/",
+      "url": "https://www.giveawayoftheday.com/leawo-dvd-ripper-13-0-2-0/",
       "categoryUrl": "https://www.giveawayoftheday.com/",
-      "image": "https://giveawayoftheday.com/wp-content/uploads/2024/01/d8b24e5631d3bfc2f0f5b3f57a7c3dfd.png"
+      "image": "https://giveawayoftheday.com/wp-content/uploads/2018/06/f5db8b0e79df4b7362266543eb458696.png"
     },
     {
       "category": "game",
       "label": "PC Game",
       "icon": "🎮",
-      "title": "Emeraldium",
-      "description": "Test your skills against 50 timed levels across an enchanting game Emeraldium!",
+      "title": "Gizmos: Spirit Of The Christmas",
+      "description": "Another great adventure in Gizmoland is happening now!",
       "price": "$4.99",
-      "url": "https://game.giveawayoftheday.com/emeraldium/",
+      "url": "https://game.giveawayoftheday.com/gizmos-spirit-of-the-christmas/",
       "categoryUrl": "https://game.giveawayoftheday.com/",
-      "image": "https://giveawayoftheday.com/wp-content/uploads/2026/12/3a6ff747f30c56c556cd8a47639ff75d.jpg"
+      "image": "https://giveawayoftheday.com/wp-content/uploads/2026/12/e31738139025c3930e4793b8ba8eeced.jpg"
     },
     {
       "category": "android",
       "label": "Android App",
       "icon": "🤖",
-      "title": "Sky Wings VIP : Pixel Fighters",
-      "description": "Are you looking for a brand new style of arcade shooter?",
-      "price": "0.99",
-      "url": "https://android.giveawayoftheday.com/sky-wings-vip-pixel-fighters/",
+      "title": "Shadow Hunter: Offline Premium",
+      "description": "The must try game for any real hack and slash fan who already got bored with just mindlessly smashing buttons.",
+      "price": "$0.99",
+      "url": "https://android.giveawayoftheday.com/demon-hunter-premium/",
       "categoryUrl": "https://android.giveawayoftheday.com/",
-      "image": "https://android.giveawayoftheday.com/wp-content/plugins/gotd_googleplay_plugin/images/2024/01/com.livezen.retroshooting.vip_app_icon_1705837740.png"
+      "image": "https://android.giveawayoftheday.com/wp-content/plugins/gotd_googleplay_plugin/images/2025/04/com.eapublishing.dhsw.paid_app_icon_1744443496.png"
     },
     {
       "category": "iphone",
       "label": "iPhone & iPad App",
       "icon": "📱",
-      "title": "Litchi for DJI Drones",
-      "description": "Unlock the full potential of your DJI drone with Litchi, everyone's favorite flight app.",
-      "price": "$24.99",
-      "url": "https://iphone.giveawayoftheday.com/litchi-for-dji-drones/",
+      "title": "Sheiko - Workout Routines",
+      "description": "Simply the best strength training system in the world from the man responsible for more gold medals than anyone else.",
+      "price": "$19.99",
+      "url": "https://iphone.giveawayoftheday.com/sheiko-workout-routines/",
       "categoryUrl": "https://iphone.giveawayoftheday.com/",
-      "image": "https://iphone.giveawayoftheday.com/wp-content/plugins/gotd_appstore_plugin/images/163/2026/12/1059218666_app_icon_big_1797580959.jpg"
+      "image": "https://iphone.giveawayoftheday.com/wp-content/plugins/gotd_appstore_plugin/images/163/2026/12/807352223_app_icon_big_1797683659.jpg"
     }
   ]
 }
