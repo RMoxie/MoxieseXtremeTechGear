@@ -2445,5 +2445,49 @@
       "https://www.amazon.com/dp/B0GD6HJCVM?tag=rmoxie-20",
       "https://www.amazon.com/dp/B00KVPTFEG?tag=rmoxie-20"
     ]
+  },
+  "2026-12-20": {
+    "ai-hardware.html": [
+      "https://www.amazon.com/dp/B0DS2WQZ2M?tag=rmoxie-20"
+    ],
+    "automotive-emergency.html": [
+      "https://www.amazon.com/dp/B0FXBH5H5F?tag=rmoxie-20"
+    ],
+    "camping-outdoors-equipment.html": [
+      "https://www.amazon.com/dp/B0FNM7LNHV?tag=rmoxie-20",
+      "https://www.amazon.com/dp/B084VJFX9M?tag=rmoxie-20",
+      "https://www.amazon.com/dp/B0H82TMLLR?tag=rmoxie-20"
+    ],
+    "drones.html": [
+      "https://www.amazon.com/dp/B0GS1KTF2F?tag=rmoxie-20",
+      "https://www.amazon.com/dp/B0FF4Q4KVZ?tag=rmoxie-20",
+      "https://www.amazon.com/dp/B0HCC5CBQ3?tag=rmoxie-20",
+      "https://www.amazon.com/dp/B0HHR17HBX?tag=rmoxie-20",
+      "https://www.amazon.com/dp/B0HG91KDBK?tag=rmoxie-20"
+    ],
+    "ebike-gear.html": [
+      "https://www.amazon.com/dp/B0HS42TRDM?tag=rmoxie-20",
+      "https://www.amazon.com/dp/B0HPFLTR87?tag=rmoxie-20",
+      "https://www.amazon.com/dp/B0HSQX67PZ?tag=rmoxie-20",
+      "https://www.amazon.com/dp/B0GZT7DF98?tag=rmoxie-20",
+      "https://www.amazon.com/dp/B0HF1BMFBW?tag=rmoxie-20"
+    ],
+    "gaming-setup.html": [
+      "https://www.amazon.com/dp/B084Y3VVNG?tag=rmoxie-20",
+      "https://www.amazon.com/dp/B07TRQH45S?tag=rmoxie-20",
+      "https://www.amazon.com/dp/B0C7Y6M51Z?tag=rmoxie-20",
+      "https://www.amazon.com/dp/B0B12FXQQF?tag=rmoxie-20",
+      "https://www.amazon.com/dp/B0HQND62HV?tag=rmoxie-20"
+    ],
+    "scuba-diving/index.html": [
+      "https://www.amazon.com/dp/B0HHMDKZCY?tag=rmoxie-20",
+      "https://www.amazon.com/dp/B0DB2GN8D8?tag=rmoxie-20"
+    ],
+    "storage-gear/index.html": [
+      "https://www.amazon.com/dp/B09CFWRXX1?tag=rmoxie-20"
+    ],
+    "tech-gifts-under-50.html": [
+      "https://www.amazon.com/dp/B0CRLXZ5J6?tag=rmoxie-20"
+    ]
   }
 }
