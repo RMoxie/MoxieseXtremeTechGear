@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T19:02:11Z",
+  "updatedAt": "2026-12-21T21:05:56Z",
   "source": "Giveaway of the Day",
   "items": [
     {
@@ -18,7 +18,7 @@
       "label": "PC Game",
       "icon": "🎮",
       "title": "Slide io Move Ball",
-      "description": "Slide the round orb across the icy board until it stops...",
+      "description": "Slide the round orb across the icy board until it stops on the teal goal ring.",
       "price": "$5.00",
       "url": "https://game.giveawayoftheday.com/slide-io-move-ball/",
       "categoryUrl": "https://game.giveawayoftheday.com/",
@@ -28,12 +28,12 @@
       "category": "android",
       "label": "Android App",
       "icon": "🤖",
-      "title": "Shadow Hunter: Offline Premium",
-      "description": "The must try game for any real hack and slash fan who already got bored with just mindlessly smashing buttons.",
-      "price": "$0.99",
-      "url": "https://android.giveawayoftheday.com/demon-hunter-premium/",
+      "title": "Space Shooter: Alien vs Galaxy Attack (Premium)",
+      "description": "A dynamic space-themed action game.",
+      "price": "$19.99",
+      "url": "https://android.giveawayoftheday.com/space-shooter-alien-vs-galaxy-attack-premium/",
       "categoryUrl": "https://android.giveawayoftheday.com/",
-      "image": "https://android.giveawayoftheday.com/wp-content/plugins/gotd_googleplay_plugin/images/100/2025/04/com.eapublishing.dhsw.paid_app_icon_1744443496.png"
+      "image": "https://android.giveawayoftheday.com/wp-content/plugins/gotd_googleplay_plugin/images/2023/12/com.space.shooter.alien.galaxyattack_app_icon_1703345294.png"
     },
     {
       "category": "iphone",
@@ -44,7 +44,7 @@
       "price": "$3.99",
       "url": "https://iphone.giveawayoftheday.com/smart-closet-fashion-style/",
       "categoryUrl": "https://iphone.giveawayoftheday.com/",
-      "image": "https://iphone.giveawayoftheday.com/wp-content/plugins/gotd_appstore_plugin/images/100/2026/12/1198057728_app_icon_big_1797841593.jpg"
+      "image": "https://iphone.giveawayoftheday.com/wp-content/plugins/gotd_appstore_plugin/images/163/2026/12/1198057728_app_icon_big_1797841593.jpg"
     }
   ]
 }
