@@ -1,28 +1,28 @@
 {
-  "updatedAt": "2026-12-20T17:21:27Z",
+  "updatedAt": "2026-12-21T19:02:11Z",
   "source": "Giveaway of the Day",
   "items": [
     {
       "category": "windows",
       "label": "Windows Software",
       "icon": "💻",
-      "title": "Display Fonts Collection",
-      "description": "19 wonderful fonts with a unique, detailed and handmade look.",
-      "price": "$15.00",
-      "url": "https://www.giveawayoftheday.com/display-fonts-collection/",
+      "title": "MobiKin Assistant for Android 5.4.67",
+      "description": "Manage data from Android devices.",
+      "price": "$29.95",
+      "url": "https://www.giveawayoftheday.com/mobikin-assistant-for-android-5-4-67/",
       "categoryUrl": "https://www.giveawayoftheday.com/",
-      "image": "https://giveawayoftheday.com/wp-content/uploads/2026/11/2adfb7c53f39040adceac05f520873a9.jpg"
+      "image": "https://giveawayoftheday.com/wp-content/uploads/2022/05/170b3ee2dc23246d29789dc6b73cc11c.png"
     },
     {
       "category": "game",
       "label": "PC Game",
       "icon": "🎮",
-      "title": "Love Alchemy: A Heart In Winter",
-      "description": "Help Ellie reveal all mysteries of the ancient castle!",
-      "price": "$9.99",
-      "url": "https://game.giveawayoftheday.com/love-alchemy-a-heart-in-winter-6/",
+      "title": "Slide io Move Ball",
+      "description": "Slide the round orb across the icy board until it stops...",
+      "price": "$5.00",
+      "url": "https://game.giveawayoftheday.com/slide-io-move-ball/",
       "categoryUrl": "https://game.giveawayoftheday.com/",
-      "image": "https://giveawayoftheday.com/wp-content/uploads/2026/12/b6f92e0483de6154dd1abbcc1685a193.jpg"
+      "image": "https://giveawayoftheday.com/wp-content/uploads/2026/12/5a068fe9175df858a1f33ff89f605cb2.png"
     },
     {
       "category": "android",
@@ -30,21 +30,21 @@
       "icon": "🤖",
       "title": "Shadow Hunter: Offline Premium",
       "description": "The must try game for any real hack and slash fan who already got bored with just mindlessly smashing buttons.",
-      "price": "0.99",
+      "price": "$0.99",
       "url": "https://android.giveawayoftheday.com/demon-hunter-premium/",
       "categoryUrl": "https://android.giveawayoftheday.com/",
-      "image": "https://android.giveawayoftheday.com/wp-content/plugins/gotd_googleplay_plugin/images/2025/04/com.eapublishing.dhsw.paid_app_icon_1744443496.png"
+      "image": "https://android.giveawayoftheday.com/wp-content/plugins/gotd_googleplay_plugin/images/100/2025/04/com.eapublishing.dhsw.paid_app_icon_1744443496.png"
     },
     {
       "category": "iphone",
       "label": "iPhone & iPad App",
       "icon": "📱",
-      "title": "Sheiko - Workout Routines",
-      "description": "Simply the best strength training system in the world from the man responsible for more gold medals than anyone else.",
-      "price": "$19.99",
-      "url": "https://iphone.giveawayoftheday.com/sheiko-workout-routines/",
+      "title": "Smart Closet - Fashion Style",
+      "description": "Smart Closet is a clean, smart and easy-to-use tool to help you manage your wardrobe and daily outfit.",
+      "price": "$3.99",
+      "url": "https://iphone.giveawayoftheday.com/smart-closet-fashion-style/",
       "categoryUrl": "https://iphone.giveawayoftheday.com/",
-      "image": "https://iphone.giveawayoftheday.com/wp-content/plugins/gotd_appstore_plugin/images/163/2026/12/807352223_app_icon_big_1797683659.jpg"
+      "image": "https://iphone.giveawayoftheday.com/wp-content/plugins/gotd_appstore_plugin/images/100/2026/12/1198057728_app_icon_big_1797841593.jpg"
     }
   ]
 }
