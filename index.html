@@ -49,7 +49,7 @@
 
   /* Top bar */
   .topbar{background:var(--navy);color:#fff;border-bottom:1px solid var(--navy-line)}
-  .topbar-in{display:flex;align-items:center;gap:18px;padding:14px 0;flex-wrap:wrap}
+  .topbar-in{display:flex;align-items:center;gap:14px;padding:14px 0;flex-wrap:wrap}
   .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:"Oswald",sans-serif;font-size:1.15rem;font-weight:600;letter-spacing:.02em}
   .brand .bolt{background:var(--orange);color:#141414;width:32px;height:32px;border-radius:8px;display:grid;place-items:center;font-size:1rem;flex:none}
   .brand small{display:block;font-family:"Barlow",sans-serif;font-size:.72rem;font-weight:500;color:#aebdd2;letter-spacing:.06em;text-transform:uppercase}
@@ -60,7 +60,7 @@
 
   /* Top bar search */
   .site-search{position:relative;margin-left:auto}
-  .site-search input{background:var(--navy-2);border:1px solid var(--navy-line);color:#fff;border-radius:8px;padding:10px 12px;font:inherit;font-size:.95rem;min-height:44px;width:190px}
+  .site-search input{background:var(--navy-2);border:1px solid var(--navy-line);color:#fff;border-radius:8px;padding:10px 12px;font:inherit;font-size:.95rem;min-height:44px;width:170px}
   .site-search input::placeholder{color:#aebdd2}
   .site-search input:focus{outline:2px solid var(--orange);outline-offset:1px}
   .search-results{position:absolute;right:0;top:calc(100% + 6px);width:min(340px,86vw);background:var(--navy-2);border:1px solid var(--navy-line);border-radius:10px;box-shadow:0 14px 34px rgba(0,0,0,.4);z-index:50;overflow:hidden}
@@ -288,14 +288,10 @@ document.addEventListener('DOMContentLoaded',function(){
       <div class="search-results" id="site-search-results" hidden></div>
     </div>
     <nav class="main" aria-label="Main">
-      <a href="#browse">Shop by area</a>
-      <a href="#categories">All categories</a>
-      <a href="#products">Featured picks</a>
+      <a href="#categories">Gear Directory</a>
+      <a href="#products">Moxie's Picks</a>
       <a href="#guides">Guides</a>
-      <a href="#offers">Offers</a>
-      <a href="#about">About</a>
-      <a href="#faq">FAQ</a>
-      <a href="#contact">Contact</a>
+      <a href="offers.html">Offers</a>
     </nav>
       <button class="theme-toggle" type="button" aria-label="Switch to light mode"><span class="theme-toggle-icon" aria-hidden="true">☀</span><span class="theme-toggle-text">Light</span></button>
   </div>
