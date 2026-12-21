@@ -57,6 +57,19 @@
   nav.main a{color:#dbe4f2;text-decoration:none;font-weight:600;font-size:.95rem;padding:10px 12px;border-radius:8px;min-height:44px;display:inline-flex;align-items:center}
   nav.main a:hover{background:var(--navy-2);color:#fff}
 
+
+  /* Top bar search */
+  .site-search{position:relative;margin-left:auto}
+  .site-search input{background:var(--navy-2);border:1px solid var(--navy-line);color:#fff;border-radius:8px;padding:10px 12px;font:inherit;font-size:.95rem;min-height:44px;width:190px}
+  .site-search input::placeholder{color:#aebdd2}
+  .site-search input:focus{outline:2px solid var(--orange);outline-offset:1px}
+  .search-results{position:absolute;right:0;top:calc(100% + 6px);width:min(340px,86vw);background:var(--navy-2);border:1px solid var(--navy-line);border-radius:10px;box-shadow:0 14px 34px rgba(0,0,0,.4);z-index:50;overflow:hidden}
+  .search-results a{display:block;padding:10px 14px;color:#dbe4f2;text-decoration:none;font-weight:600}
+  .search-results a small{display:block;color:#aebdd2;font-weight:500;font-size:.82rem}
+  .search-results a:hover,.search-results a:focus{background:var(--navy);color:#fff}
+  .search-results .none{padding:10px 14px;color:#aebdd2}
+  nav.main{margin-left:0}
+
   /* Hero */
   .hero{background:radial-gradient(900px 500px at 85% -10%,rgba(255,122,26,.16),transparent 60%),linear-gradient(180deg,var(--navy-2),var(--navy));color:#fff;position:relative;overflow:hidden}
   .hero-grid-bg{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:56px 56px;pointer-events:none}
@@ -270,6 +283,10 @@ document.addEventListener('DOMContentLoaded',function(){
 <header class="topbar">
   <div class="wrap topbar-in">
     <a class="brand" href="index.html"><span class="bolt" aria-hidden="true">⚡</span><span>Moxie's eXtreme TechGear<small>Real-world tech gear</small></span></a>
+    <div class="site-search">
+      <input type="search" id="site-search-input" placeholder="⌕ Search categories" aria-label="Search categories" autocomplete="off">
+      <div class="search-results" id="site-search-results" hidden></div>
+    </div>
     <nav class="main" aria-label="Main">
       <a href="#browse">Shop by area</a>
       <a href="#categories">All categories</a>
@@ -322,7 +339,7 @@ document.addEventListener('DOMContentLoaded',function(){
         <h2>Start with what you're setting up.</h2>
         <p>A clear route through tech, home gear, the outdoors, and ride &amp; fly.</p>
       </div>
-      <span class="count">4 areas · 28 categories</span>
+      <span class="count">4 areas · 29 categories</span>
     </div>
 
     <div class="chips" role="group" aria-label="Filter areas">
@@ -347,6 +364,12 @@ document.addEventListener('DOMContentLoaded',function(){
             <li><a href="ai-hardware.html">AI Hardware</a><span class="arr" aria-hidden="true">↗</span></li>
             <li><a href="tech-gifts-under-50.html">Tech Gifts Under $50</a><span class="arr" aria-hidden="true">↗</span></li>
             <li><a href="audio-gear.html">Audio Gear</a><span class="arr" aria-hidden="true">↗</span></li>
+            <li><a href="cable-management.html">Cable Management</a><span class="arr" aria-hidden="true">↗</span></li>
+            <li><a href="coding-gear/index.html">Coding Gear</a><span class="arr" aria-hidden="true">↗</span></li>
+            <li><a href="desktop-systems/index.html">Desktop Systems</a><span class="arr" aria-hidden="true">↗</span></li>
+            <li><a href="portable-computers/index.html">Portable Computers</a><span class="arr" aria-hidden="true">↗</span></li>
+            <li><a href="storage-gear/index.html">Storage Gear</a><span class="arr" aria-hidden="true">↗</span></li>
+            <li><a href="high-tech.html">High-Tech</a><span class="arr" aria-hidden="true">↗</span></li>
           </ul>
         </div>
       </article>
@@ -379,11 +402,6 @@ document.addEventListener('DOMContentLoaded',function(){
             <li><a href="womens-outdoor-apparel.html">Women's Outdoor Apparel</a><span class="arr" aria-hidden="true">↗</span></li>
             <li><a href="automotive-emergency.html">Automotive Emergency</a><span class="arr" aria-hidden="true">↗</span></li>
             <li><a href="scuba-diving/index.html">Scuba Diving</a><span class="arr" aria-hidden="true">↗</span></li>
-            <li><a href="cable-management.html">Cable Management</a><span class="arr" aria-hidden="true">↗</span></li>
-            <li><a href="coding-gear/index.html">Coding Gear</a><span class="arr" aria-hidden="true">↗</span></li>
-            <li><a href="desktop-systems/index.html">Desktop Systems</a><span class="arr" aria-hidden="true">↗</span></li>
-            <li><a href="portable-computers/index.html">Portable Computers</a><span class="arr" aria-hidden="true">↗</span></li>
-            <li><a href="storage-gear/index.html">Storage Gear</a><span class="arr" aria-hidden="true">↗</span></li>
           </ul>
         </div>
       </article>
@@ -416,7 +434,7 @@ document.addEventListener('DOMContentLoaded',function(){
         <h2>Every category, in one place.</h2>
         <p>The full layout of the site in the new look — each category opens its page on the live catalog.</p>
       </div>
-      <span class="count">28 categories · 4 areas</span>
+      <span class="count">29 categories · 4 areas</span>
     </div>
 
     <div class="directory">
@@ -430,6 +448,12 @@ document.addEventListener('DOMContentLoaded',function(){
           <li><a href="ai-hardware.html">AI Hardware <span class="arr" aria-hidden="true">↗</span></a></li>
           <li><a href="tech-gifts-under-50.html">Tech Gifts Under $50 <span class="arr" aria-hidden="true">↗</span></a></li>
           <li><a href="audio-gear.html">Audio Gear <span class="arr" aria-hidden="true">↗</span></a></li>
+          <li><a href="cable-management.html">Cable Management <span class="arr" aria-hidden="true">↗</span></a></li>
+          <li><a href="coding-gear/index.html">Coding Gear <span class="arr" aria-hidden="true">↗</span></a></li>
+          <li><a href="desktop-systems/index.html">Desktop Systems <span class="arr" aria-hidden="true">↗</span></a></li>
+          <li><a href="portable-computers/index.html">Portable Computers <span class="arr" aria-hidden="true">↗</span></a></li>
+          <li><a href="storage-gear/index.html">Storage Gear <span class="arr" aria-hidden="true">↗</span></a></li>
+          <li><a href="high-tech.html">High-Tech <span class="arr" aria-hidden="true">↗</span></a></li>
         </ul>
       </div>
       <div class="dir-group">
@@ -454,11 +478,6 @@ document.addEventListener('DOMContentLoaded',function(){
           <li><a href="womens-outdoor-apparel.html">Women's Outdoor Apparel <span class="arr" aria-hidden="true">↗</span></a></li>
           <li><a href="automotive-emergency.html">Automotive Emergency <span class="arr" aria-hidden="true">↗</span></a></li>
           <li><a href="scuba-diving/index.html">Scuba Diving <span class="arr" aria-hidden="true">↗</span></a></li>
-          <li><a href="cable-management.html">Cable Management <span class="arr" aria-hidden="true">↗</span></a></li>
-          <li><a href="coding-gear/index.html">Coding Gear <span class="arr" aria-hidden="true">↗</span></a></li>
-          <li><a href="desktop-systems/index.html">Desktop Systems <span class="arr" aria-hidden="true">↗</span></a></li>
-          <li><a href="portable-computers/index.html">Portable Computers <span class="arr" aria-hidden="true">↗</span></a></li>
-          <li><a href="storage-gear/index.html">Storage Gear <span class="arr" aria-hidden="true">↗</span></a></li>
         </ul>
       </div>
       <div class="dir-group">
@@ -512,7 +531,7 @@ document.addEventListener('DOMContentLoaded',function(){
     <p class="eyebrow">From the gear list</p>
     <div class="sec-head">
       <div>
-        <h2>A few products from the original catalog.</h2>
+        <h2>A few featured picks from the catalog.</h2>
         <p>Listing details and prices can change. Amazon's price at checkout is always the one that counts.</p>
       </div>
       <a class="shop" href="drones.html" style="margin:0">More featured picks <span aria-hidden="true">→</span></a>
@@ -546,12 +565,12 @@ document.addEventListener('DOMContentLoaded',function(){
         <div class="prod-img"><img src="B07PBD6J2W.jpg" alt="Holy Stone HS210 Mini Drone" loading="lazy"></div>
         <span class="tag">Drones</span>
         <h3>Holy Stone HS210 Mini Drone</h3>
-        <p>A tiny indoor flyer that&rsquo;s nearly indestructible &mdash; toss to launch, auto-hover, and 3D flips, with three batteries in the box.</p>
+        <p>A tiny indoor flyer that&rsquo;s built to take bumps &mdash; toss to launch, auto-hover, and 3D flips, with three batteries in the box.</p>
         <a class="shop" href="https://www.amazon.com/dp/B07PBD6J2W?tag=rmoxie-20" target="_blank" rel="sponsored noopener noreferrer">Shop on Amazon <span aria-hidden="true">↗</span></a>
       </article>
     </div>
 
-    <p class="fineprint">Anything you buy after following a product link supports the site, at no extra cost to you. As an Amazon Associate I earn from qualifying purchases. Prices and availability checked December 11, 2026. Amazon's price at checkout is always the one that counts.</p>
+    <p class="fineprint">Anything you buy after following a product link supports the site, at no extra cost to you. As an Amazon Associate I earn from qualifying purchases. Prices and availability checked December 21, 2026. Amazon's price at checkout is always the one that counts.</p>
   </div>
 </section>
 
@@ -669,7 +688,7 @@ document.addEventListener('DOMContentLoaded',function(){
 <footer>
   <div class="wrap">
     <a class="brand" href="index.html"><span class="bolt" aria-hidden="true">⚡</span><span>Moxie's eXtreme TechGear</span></a>
-    <p>As an Amazon Associate I earn from qualifying purchases. Product links on this page carry tag rmoxie-20. Listing details and prices can change — Amazon's price at checkout is always the one that counts. Price disclaimer current as of December 11, 2026.</p>
+    <p>As an Amazon Associate I earn from qualifying purchases. Product links on this page carry tag rmoxie-20. Listing details and prices can change — Amazon's price at checkout is always the one that counts. Price disclaimer current as of December 21, 2026.</p>
     <nav aria-label="Footer">
       <a href="index.html">Homepage</a>
       <a href="computers.html">Computers</a>
@@ -721,6 +740,39 @@ document.addEventListener('DOMContentLoaded',function(){
           lane.hidden = !(f === 'all' || lane.getAttribute('data-lane') === f);
         });
       });
+    });
+  })();
+
+  (function(){
+    var input=document.getElementById('site-search-input');
+    var box=document.getElementById('site-search-results');
+    if(!input||!box)return;
+    var data=null,loading=false;
+    function load(){
+      if(data||loading)return; loading=true;
+      fetch('search-keywords.json').then(function(r){return r.json();}).then(function(j){data=j;render();}).catch(function(){data=[];render();});
+    }
+    function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+    function render(){
+      var q=input.value.trim().toLowerCase();
+      if(!q){box.hidden=true;box.innerHTML='';return;}
+      if(!data){box.hidden=false;box.innerHTML='<div class="none">Searching…</div>';return;}
+      var hits=data.filter(function(e){
+        var hay=(e.title+' '+(e.description||'')+' '+((e.keywords||[]).join(' '))).toLowerCase();
+        return q.split(/\s+/).every(function(w){return hay.indexOf(w)>-1;});
+      }).slice(0,8);
+      box.hidden=false;
+      box.innerHTML=hits.length?hits.map(function(e){
+        var url=e.url.replace(/^\//,'');
+        return '<a href="'+esc(url)+'">'+esc(e.title)+'<small>'+esc((e.description||'').slice(0,90))+'</small></a>';
+      }).join(''):'<div class="none">No matches — try “drone”, “fishing”, or “battery”.</div>';
+    }
+    input.addEventListener('focus',load);
+    input.addEventListener('input',function(){load();render();});
+    document.addEventListener('click',function(ev){if(!box.contains(ev.target)&&ev.target!==input)box.hidden=true;});
+    input.addEventListener('keydown',function(ev){
+      if(ev.key==='Enter'){var first=box.querySelector('a');if(first)window.location.href=first.getAttribute('href');}
+      if(ev.key==='Escape'){box.hidden=true;input.blur();}
     });
   })();
 </script>
