@@ -1,28 +1,28 @@
 {
-  "updatedAt": "2026-12-22T19:22:42Z",
+  "updatedAt": "2026-12-23T19:02:52Z",
   "source": "Giveaway of the Day",
   "items": [
     {
       "category": "windows",
       "label": "Windows Software",
       "icon": "💻",
-      "title": "Christmas 2026 Giveaway Party",
-      "description": "Celebrate the holiday season with SwifDoo PDF and 21 amazing partners!",
-      "price": "$1.054",
-      "url": "https://www.giveawayoftheday.com/christmas-2026-giveaway-party/",
+      "title": "Ashampoo COLOR #8",
+      "description": "Automatic optimization to your preference!",
+      "price": "$70.00",
+      "url": "https://www.giveawayoftheday.com/ashampoo-color-8/",
       "categoryUrl": "https://www.giveawayoftheday.com/",
-      "image": "https://giveawayoftheday.com/wp-content/uploads/2026/12/a9fc6335300e76abed7dfcb67a732bcf.png"
+      "image": "https://giveawayoftheday.com/wp-content/uploads/2026/11/d81d958595331f44905f0b8479ba5f05.png"
     },
     {
       "category": "game",
       "label": "PC Game",
       "icon": "🎮",
-      "title": "TV repair line",
-      "description": "Inspect monitors as they roll along a factory conveyor and fix every flaw.",
+      "title": "Rebound Rally io",
+      "description": "A cartoon arcade about a bouncing ball and playful physics on a toy court.",
       "price": "$5.00",
-      "url": "https://game.giveawayoftheday.com/tv-repair-line/",
+      "url": "https://game.giveawayoftheday.com/rebound-rally-io/",
       "categoryUrl": "https://game.giveawayoftheday.com/",
-      "image": "https://giveawayoftheday.com/wp-content/uploads/2026/12/7e40656db3e08bbf5a5638671e85d104.avif"
+      "image": "https://giveawayoftheday.com/wp-content/uploads/2026/12/d6b08487ff24ca2a5cce798b0f546bd4.avif"
     },
     {
       "category": "android",
@@ -39,12 +39,12 @@
       "category": "iphone",
       "label": "iPhone & iPad App",
       "icon": "📱",
-      "title": "Fotospot Road Trip Community",
-      "description": "Fotospot is your ultimate road trip companion!",
-      "price": "$4.99",
-      "url": "https://iphone.giveawayoftheday.com/fotospot-road-trip-community/",
+      "title": "Custom Notch",
+      "description": "Customise your notches on your iPhone X with Custom Notch Wallpapers.",
+      "price": "$0.99",
+      "url": "https://iphone.giveawayoftheday.com/custom-notch/",
       "categoryUrl": "https://iphone.giveawayoftheday.com/",
-      "image": "https://iphone.giveawayoftheday.com/wp-content/plugins/gotd_appstore_plugin/images/163/2026/10/1200952700_app_icon_big_1792243042.jpg"
+      "image": "https://iphone.giveawayoftheday.com/wp-content/plugins/gotd_appstore_plugin/images/163/2026/12/1313357241_app_icon_big_1798012885.jpg"
     }
   ]
 }
