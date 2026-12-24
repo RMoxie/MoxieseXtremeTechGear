@@ -1,50 +1,50 @@
 {
-  "updatedAt": "2026-12-23T19:02:52Z",
+  "updatedAt": "2026-12-24T18:48:19Z",
   "source": "Giveaway of the Day",
   "items": [
     {
       "category": "windows",
       "label": "Windows Software",
       "icon": "💻",
-      "title": "Ashampoo COLOR #8",
-      "description": "Automatic optimization to your preference!",
-      "price": "$70.00",
-      "url": "https://www.giveawayoftheday.com/ashampoo-color-8/",
+      "title": "SnippyText 1.0.44",
+      "description": "Type less. Paste more.",
+      "price": "$21.00",
+      "url": "https://www.giveawayoftheday.com/snippytext/",
       "categoryUrl": "https://www.giveawayoftheday.com/",
-      "image": "https://giveawayoftheday.com/wp-content/uploads/2026/11/d81d958595331f44905f0b8479ba5f05.png"
+      "image": "https://giveawayoftheday.com/wp-content/uploads/2026/11/340003451acc9e50a986878d269c98ac.png"
     },
     {
       "category": "game",
       "label": "PC Game",
       "icon": "🎮",
-      "title": "Rebound Rally io",
-      "description": "A cartoon arcade about a bouncing ball and playful physics on a toy court.",
+      "title": "Sky io Hop 3D",
+      "description": "A vibrant three dimensional adventure set on floating islands.",
       "price": "$5.00",
-      "url": "https://game.giveawayoftheday.com/rebound-rally-io/",
+      "url": "https://game.giveawayoftheday.com/sky-io-hop-3d/",
       "categoryUrl": "https://game.giveawayoftheday.com/",
-      "image": "https://giveawayoftheday.com/wp-content/uploads/2026/12/d6b08487ff24ca2a5cce798b0f546bd4.avif"
+      "image": "https://giveawayoftheday.com/wp-content/uploads/2026/12/8b7e1ecb9e983f5b5497db0937c24d7d.webp"
     },
     {
       "category": "android",
       "label": "Android App",
       "icon": "🤖",
-      "title": "Space Shooter: Alien vs Galaxy Attack (Premium)",
-      "description": "A dynamic space-themed action game.",
-      "price": "19.99",
-      "url": "https://android.giveawayoftheday.com/space-shooter-alien-vs-galaxy-attack-premium/",
+      "title": "Final Castle Defence : Idle RPG",
+      "description": "Defense RPG is to train heroes, towers and pets to defend the Castle against enemies.",
+      "price": "1.59",
+      "url": "https://android.giveawayoftheday.com/final-castle-defence-idle-rpg/",
       "categoryUrl": "https://android.giveawayoftheday.com/",
-      "image": "https://android.giveawayoftheday.com/wp-content/plugins/gotd_googleplay_plugin/images/2023/12/com.space.shooter.alien.galaxyattack_app_icon_1703345294.png"
+      "image": "https://android.giveawayoftheday.com/wp-content/plugins/gotd_googleplay_plugin/images/2023/11/com.gdx.dh.game.sdefence_app_icon_1701182875.png"
     },
     {
       "category": "iphone",
       "label": "iPhone & iPad App",
       "icon": "📱",
-      "title": "Custom Notch",
-      "description": "Customise your notches on your iPhone X with Custom Notch Wallpapers.",
-      "price": "$0.99",
-      "url": "https://iphone.giveawayoftheday.com/custom-notch/",
+      "title": "ToonCamera",
+      "description": "Transform your world into a live cartoon!",
+      "price": "$4.99",
+      "url": "https://iphone.giveawayoftheday.com/tooncamera/",
       "categoryUrl": "https://iphone.giveawayoftheday.com/",
-      "image": "https://iphone.giveawayoftheday.com/wp-content/plugins/gotd_appstore_plugin/images/163/2026/12/1313357241_app_icon_big_1798012885.jpg"
+      "image": "https://iphone.giveawayoftheday.com/wp-content/plugins/gotd_appstore_plugin/images/163/2017/04/392538848_app_icon_big_1493366529.jpg"
     }
   ]
 }
