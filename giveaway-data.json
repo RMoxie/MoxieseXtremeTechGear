@@ -1,50 +1,50 @@
 {
-  "updatedAt": "2026-12-24T18:48:19Z",
+  "updatedAt": "2026-12-25T16:55:06Z",
   "source": "Giveaway of the Day",
   "items": [
     {
       "category": "windows",
       "label": "Windows Software",
       "icon": "💻",
-      "title": "SnippyText 1.0.44",
-      "description": "Type less. Paste more.",
-      "price": "$21.00",
-      "url": "https://www.giveawayoftheday.com/snippytext/",
+      "title": "Christmas Elf 3.6",
+      "description": "Christmas decorations for your Windows desktop!",
+      "price": "$14.95",
+      "url": "https://www.giveawayoftheday.com/christmas-elf-3-6/",
       "categoryUrl": "https://www.giveawayoftheday.com/",
-      "image": "https://giveawayoftheday.com/wp-content/uploads/2026/11/340003451acc9e50a986878d269c98ac.png"
+      "image": "https://giveawayoftheday.com/wp-content/uploads/2024/12/cdd65e21f60b420c78d6beee8cbc7e64.png"
     },
     {
       "category": "game",
       "label": "PC Game",
       "icon": "🎮",
-      "title": "Sky io Hop 3D",
-      "description": "A vibrant three dimensional adventure set on floating islands.",
+      "title": "Gem Cascade io 3D",
+      "description": "Swap adjacent gems to line up three or more of the same kind and score points.",
       "price": "$5.00",
-      "url": "https://game.giveawayoftheday.com/sky-io-hop-3d/",
+      "url": "https://game.giveawayoftheday.com/gem-cascade-io-3d/",
       "categoryUrl": "https://game.giveawayoftheday.com/",
-      "image": "https://giveawayoftheday.com/wp-content/uploads/2026/12/8b7e1ecb9e983f5b5497db0937c24d7d.webp"
+      "image": "https://giveawayoftheday.com/wp-content/uploads/2026/12/9a39de3fc775786f83b43e3ec9131fa9.avif"
     },
     {
       "category": "android",
       "label": "Android App",
       "icon": "🤖",
-      "title": "Final Castle Defence : Idle RPG",
-      "description": "Defense RPG is to train heroes, towers and pets to defend the Castle against enemies.",
-      "price": "1.59",
-      "url": "https://android.giveawayoftheday.com/final-castle-defence-idle-rpg/",
+      "title": "Deals Tracker for eBay PRO - Real Time Alerts",
+      "description": "Track deals for eBay.",
+      "price": "4.99",
+      "url": "https://android.giveawayoftheday.com/deals-tracker-for-ebay-pro-real-time-alerts/",
       "categoryUrl": "https://android.giveawayoftheday.com/",
-      "image": "https://android.giveawayoftheday.com/wp-content/plugins/gotd_googleplay_plugin/images/2023/11/com.gdx.dh.game.sdefence_app_icon_1701182875.png"
+      "image": "https://android.giveawayoftheday.com/wp-content/plugins/gotd_googleplay_plugin/images/2023/12/com.tomlocksapps.dealstracker.ebay.pro_app_icon_1703414768.png"
     },
     {
       "category": "iphone",
       "label": "iPhone & iPad App",
       "icon": "📱",
-      "title": "ToonCamera",
-      "description": "Transform your world into a live cartoon!",
-      "price": "$4.99",
-      "url": "https://iphone.giveawayoftheday.com/tooncamera/",
+      "title": "pwSafe 2 - Password Safe",
+      "description": "Manage your passwords and passkeys on iPhone and iPad.",
+      "price": "$2.99",
+      "url": "https://iphone.giveawayoftheday.com/pwsafe-2-password-safe/",
       "categoryUrl": "https://iphone.giveawayoftheday.com/",
-      "image": "https://iphone.giveawayoftheday.com/wp-content/plugins/gotd_appstore_plugin/images/163/2017/04/392538848_app_icon_big_1493366529.jpg"
+      "image": "https://iphone.giveawayoftheday.com/wp-content/plugins/gotd_appstore_plugin/images/163/2026/12/938922963_app_icon_big_1798187149.jpg"
     }
   ]
 }
