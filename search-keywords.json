@@ -1836,5 +1836,196 @@
       "yukon",
       "carshion"
     ]
+  },
+  {
+    "title": "Gaming Headsets",
+    "url": "/gaming-headsets.html",
+    "description": "Gaming Headsets: wired Turtle Beach, Razer, Logitech and HyperX picks, wireless Logitech, Turtle Beach and SteelSeries models, plus PlayStation PULSE Elite, Corsair HS80, Astro A50 and Arctis Nova Pro with plain buying notes.",
+    "keywords": [
+      "gaming headsets",
+      "turtle",
+      "razer",
+      "logitech",
+      "hyperx",
+      "steelseries",
+      "playstation",
+      "corsair"
+    ]
+  },
+  {
+    "title": "Gaming Keyboards & Mice",
+    "url": "/gaming-keyboards-mice.html",
+    "description": "Gaming Keyboards & Mice: HyperX, Keychron, Razer, Logitech G and SteelSeries mechanical keyboards plus wired and wireless gaming mice with plain buying notes.",
+    "keywords": [
+      "gaming keyboards & mice",
+      "hyperx",
+      "keychron",
+      "steelseries",
+      "logitech",
+      "razer"
+    ]
+  },
+  {
+    "title": "Controllers & Gamepads",
+    "url": "/controllers-gamepads.html",
+    "description": "Controllers & Gamepads: Xbox Wireless, GameSir, Logitech and 8BitDo picks for PC, DualSense, DualSense Edge, PDP REMATCH and Switch 2 Pro for consoles, plus Xbox Elite Core, Nacon Revolution X Unlimited, Turtle Beach Stealth Ultra and 8BitDo Pro 2 with plain buying notes.",
+    "keywords": [
+      "controllers & gamepads",
+      "xbox",
+      "gamesir",
+      "logitech",
+      "8bitdo",
+      "playstation",
+      "pdp",
+      "nintendo",
+      "nacon",
+      "turtle"
+    ]
+  },
+  {
+    "title": "Gaming Chairs & Desks",
+    "url": "/gaming-chairs-desks.html",
+    "description": "Gaming Chairs & Desks: Dowinx, GTRACING, Razer Iskur V2 X and AutoFull G7 chairs, RGB and L-shaped gaming desks, a VIVO standing desk, monitor arm, cable tray, headphone hanger and foot rest with plain buying notes.",
+    "keywords": [
+      "gaming chairs & desks",
+      "dowinx",
+      "gtracing",
+      "razer",
+      "autofull",
+      "hldirect",
+      "sedeta",
+      "eureka",
+      "vivo",
+      "ergear"
+    ]
+  },
+  {
+    "title": "VR & AR Gear",
+    "url": "/vr-ar-gear.html",
+    "description": "VR & AR Gear: Meta Quest 3S and Quest 3, PlayStation VR2, XREAL One Pro AR glasses, BOBOVR and KIWI battery straps, charging dock, carrying case, Link cable, facial interface, PS VR2 PC adapter and lens cover with plain buying notes.",
+    "keywords": [
+      "vr & ar gear",
+      "meta",
+      "playstation",
+      "xreal",
+      "bobovr",
+      "kiwi",
+      "yoges",
+      "krypthos",
+      "iniu",
+      "globular"
+    ]
+  },
+  {
+    "title": "Retro & Handheld Gaming",
+    "url": "/retro-handheld-gaming.html",
+    "description": "Retro & Handheld Gaming: Anbernic RG35XX H, RG40XX H and RG35XX SP, Miyoo Mini Plus, Nintendo Switch 2, CRKD Nitro Deck, 8BitDo Pro 2 and SN30 Pro controllers, SanDisk microSD, Atari 2600+, Hyperkin RetroN 77 and CX40+ wireless joystick with plain buying notes.",
+    "keywords": [
+      "retro & handheld gaming",
+      "anbernic",
+      "miyoo",
+      "nintendo",
+      "crkd",
+      "8bitdo",
+      "sandisk",
+      "atari",
+      "hyperkin"
+    ]
+  },
+  {
+    "title": "Streaming & Capture Gear",
+    "url": "/streaming-capture-gear.html",
+    "description": "Streaming & Capture Gear: Elgato and AVerMedia capture cards, Logitech, Razer and Elgato webcams, key light, USB and XLR microphones and a Stream Deck, with plain buying notes on resolution, pass-through and what is not included.",
+    "keywords": [
+      "streaming & capture gear",
+      "elgato",
+      "avermedia",
+      "logitech",
+      "razer",
+      "shure"
+    ]
+  },
+  {
+    "title": "Board Games & Puzzles",
+    "url": "/board-games-puzzles.html",
+    "description": "Board Games & Puzzles: CATAN, Ticket to Ride, Wingspan, Azul, Codenames, Pandemic, Exploding Kittens, Carcassonne, Splendor, Ravensburger 1000-piece puzzles and a magnetic wooden chess set, with player counts, ages and play times.",
+    "keywords": [
+      "board games & puzzles",
+      "catan",
+      "ticket",
+      "wingspan",
+      "azul",
+      "codenames",
+      "pandemic",
+      "exploding",
+      "carcassonne",
+      "splendor"
+    ]
+  },
+  {
+    "title": "Home Theater & Soundbars",
+    "url": "/home-theater-soundbars.html",
+    "description": "Home Theater & Soundbars: Roku, Amazon Fire TV, Sony, Vizio, JBL, Bose, Sonos, Polk and Samsung soundbars from budget to flagship surround, with HDMI eARC, Dolby Atmos and subwoofer-included notes.",
+    "keywords": [
+      "home theater & soundbars",
+      "roku",
+      "amazon",
+      "sony",
+      "vizio",
+      "jbl",
+      "bose",
+      "sonos",
+      "polk",
+      "samsung"
+    ]
+  },
+  {
+    "title": "Projectors & Movie Night",
+    "url": "/projectors-movie-night.html",
+    "description": "Projectors & Movie Night: XGIMI Halo+ and MoGo 4, Nebula Capsule 3 and Mars 3 Air, Epson and BenQ living-room projectors, pull-down and portable screens and a foldable stand, with honest lumens and throw-distance notes.",
+    "keywords": [
+      "projectors & movie night",
+      "xgimi",
+      "nebula",
+      "soundcore",
+      "epson",
+      "benq",
+      "elite",
+      "vivohome",
+      "120\""
+    ]
+  },
+  {
+    "title": "Karaoke & Party Tech",
+    "url": "/karaoke-party-tech.html",
+    "description": "Karaoke & Party Tech: JBL PartyBox Stage 320 and Club 120, Sony SRS-XV500, ION Block Rocker, Singing Machine and Moukey karaoke systems, BONAOK mic, JBL and Phenyx Pro wireless mics, Shure SM58 and a mini mixer.",
+    "keywords": [
+      "karaoke & party tech",
+      "jbl",
+      "sony",
+      "ion",
+      "singing",
+      "moukey",
+      "bonaok",
+      "phenyx",
+      "shure"
+    ]
+  },
+  {
+    "title": "Arcade & Collectibles",
+    "url": "/arcade-collectibles.html",
+    "description": "Arcade & Collectibles: Arcade1Up Pac-Man, Ms. Pac-Man and Galaga Deluxe cabinets and Countercade, HORI, 8BitDo, MAYFLASH and Qanba fight sticks, Atari 2600+ Pac-Man Edition, Evercade EXP-R, My Arcade Pocket Player and LEGO Icons Pac-Man Arcade.",
+    "keywords": [
+      "arcade & collectibles",
+      "arcade1up",
+      "hori",
+      "8bitdo",
+      "mayflash",
+      "qanba",
+      "atari",
+      "evercade",
+      "my",
+      "lego"
+    ]
   }
 ]
