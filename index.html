@@ -275,7 +275,29 @@ document.addEventListener('DOMContentLoaded',function(){
   });
 });})();
 </script>
-<style>/* five lanes across (Dec 25, 2026) */.lanes{grid-template-columns:repeat(5,1fr);gap:14px}.lane-body{padding:16px}.lane-body h3{font-size:1.15rem}.lane-links a{font-size:.92rem}@media(max-width:1100px){.lanes{grid-template-columns:repeat(3,1fr)}}@media(max-width:820px){.lanes{grid-template-columns:repeat(2,1fr)}}@media(max-width:560px){.lanes{grid-template-columns:1fr}}</style></head>
+<style>/* five lanes across (Dec 25, 2026) */.lanes{grid-template-columns:repeat(5,1fr);gap:14px}.lane-body{padding:16px}.lane-body h3{font-size:1.15rem}.lane-links a{font-size:.92rem}@media(max-width:1100px){.lanes{grid-template-columns:repeat(3,1fr)}}@media(max-width:820px){.lanes{grid-template-columns:repeat(2,1fr)}}@media(max-width:560px){.lanes{grid-template-columns:1fr}}</style>
+<style id="simple-shopping-sample">
+  /* SAMPLE Dec 26, 2026 — Simple Shopping, one bucket at a time (Moxie's idea).
+     Featured first: "$5 and under finds". Other buckets shown muted as roadmap. */
+  #simple-shopping{padding:48px 0 4px}
+  .ss-note{color:var(--muted);font-size:1.08rem;margin:10px 0 0;max-width:62ch}
+  .ss-layout{display:grid;grid-template-columns:minmax(300px,5fr) 7fr;gap:14px;margin-top:26px;align-items:stretch}
+  .ss-feature{border-radius:18px;padding:30px 28px;min-height:300px;display:flex;flex-direction:column;align-items:flex-start;gap:12px;text-decoration:none;background:radial-gradient(420px 260px at 90% -10%,rgba(255,233,61,.35),transparent 60%),#6a00f4;color:#fff;transition:transform .15s ease,box-shadow .15s ease}
+  .ss-feature:hover,.ss-feature:focus-visible{transform:translateY(-3px);box-shadow:0 16px 34px rgba(0,0,0,.32)}
+  .ss-feature:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+  .ss-feature .ss-kicker{font-family:"Oswald",sans-serif;font-size:.78rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#f3b8ff}
+  .ss-feature .ss-label{font-family:"Oswald",sans-serif;font-weight:600;font-size:clamp(2.4rem,4.5vw,3.4rem);line-height:1.05;color:#ffe93d}
+  .ss-feature .ss-sub{font-size:1.05rem;font-weight:600;color:#efe6ff;max-width:34ch}
+  .ss-pill{margin-top:auto;display:inline-block;padding:12px 28px;border-radius:999px;font-weight:700;font-size:1.05rem;background:#f3b8ff;color:#3b0066}
+  .ss-next{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+  .ss-soon{border-radius:14px;padding:16px 14px;min-height:142px;display:flex;flex-direction:column;gap:8px;background:var(--card);border:1.5px dashed var(--line);color:var(--muted)}
+  .ss-soon .ss-label{font-family:"Oswald",sans-serif;font-weight:600;font-size:1.12rem;line-height:1.15;color:var(--ink);opacity:.55}
+  .ss-soon .ss-tag{margin-top:auto;font-size:.78rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;opacity:.75}
+  .ss-fine{color:var(--muted);font-size:.9rem;margin:16px 0 0}
+  @media(max-width:900px){.ss-layout{grid-template-columns:1fr}.ss-feature{min-height:240px}}
+  @media(max-width:640px){.ss-next{grid-template-columns:repeat(2,1fr)}.ss-soon{min-height:118px}}
+</style>
+</head>
 <body>
 
 
@@ -325,6 +347,37 @@ document.addEventListener('DOMContentLoaded',function(){
     </div>
   </div>
 </div>
+
+
+<!-- SIMPLE SHOPPING (sample, Dec 26 2026) -->
+<section id="simple-shopping">
+  <div class="wrap">
+    <p class="eyebrow">Simple shopping</p>
+    <div class="sec-head">
+      <div>
+        <h2>Pick a price. Start there.</h2>
+        <p class="ss-note">For folks who like a simpler way to shop — no digging through a thousand listings. We're adding these one at a time, starting with the $5 finds. Tap the big tile and Amazon shows you what's in it.</p>
+      </div>
+    </div>
+    <div class="ss-layout">
+      <a class="ss-feature" href="https://www.amazon.com/s?k=bargain+deals&amp;rh=p_36%3A-500&amp;tag=rmoxie-20" target="_blank" rel="nofollow sponsored noopener">
+        <span class="ss-kicker">First up</span>
+        <span class="ss-label">$5 and under finds</span>
+        <span class="ss-sub">Everyday bargains, all five bucks or less — about a hundred things to poke through.</span>
+        <span class="ss-pill">Shop now</span>
+      </a>
+      <div class="ss-next">
+        <div class="ss-soon" aria-hidden="true"><span class="ss-label">Car essentials under $5</span><span class="ss-tag">Coming next</span></div>
+        <div class="ss-soon" aria-hidden="true"><span class="ss-label">Home improvement under $10</span><span class="ss-tag">Coming next</span></div>
+        <div class="ss-soon" aria-hidden="true"><span class="ss-label">Outdoor gear under $15</span><span class="ss-tag">Coming next</span></div>
+        <div class="ss-soon" aria-hidden="true"><span class="ss-label">Shoes under $15</span><span class="ss-tag">Coming next</span></div>
+        <div class="ss-soon" aria-hidden="true"><span class="ss-label">Tech &amp; gadgets from $3</span><span class="ss-tag">Coming next</span></div>
+        <div class="ss-soon" aria-hidden="true"><span class="ss-label">Tech under $5</span><span class="ss-tag">Coming next</span></div>
+      </div>
+    </div>
+    <p class="ss-fine">The big tile opens an Amazon search already filtered to $5 and under. The greyed tiles are what's coming next — they're not links yet. As an Amazon Associate I earn from qualifying purchases.</p>
+  </div>
+</section>
 
 <!-- BROWSE -->
 <section id="categories"><span id="browse"></span>
