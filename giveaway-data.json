@@ -1,28 +1,28 @@
 {
-  "updatedAt": "2026-12-25T16:55:06Z",
+  "updatedAt": "2026-12-26T17:41:44Z",
   "source": "Giveaway of the Day",
   "items": [
     {
       "category": "windows",
       "label": "Windows Software",
       "icon": "💻",
-      "title": "Christmas Elf 3.6",
-      "description": "Christmas decorations for your Windows desktop!",
-      "price": "$14.95",
-      "url": "https://www.giveawayoftheday.com/christmas-elf-3-6/",
+      "title": "HT Parental Controls 26.10.28",
+      "description": "Make your child's computer experience healthy and happy!",
+      "price": "$7.50 / month",
+      "url": "https://www.giveawayoftheday.com/ht-parental-controls-26-10-28/",
       "categoryUrl": "https://www.giveawayoftheday.com/",
-      "image": "https://giveawayoftheday.com/wp-content/uploads/2024/12/cdd65e21f60b420c78d6beee8cbc7e64.png"
+      "image": "https://giveawayoftheday.com/wp-content/uploads/2025/08/ed3a9191eb029a6753cf178582c8e86d.png"
     },
     {
       "category": "game",
       "label": "PC Game",
       "icon": "🎮",
-      "title": "Gem Cascade io 3D",
-      "description": "Swap adjacent gems to line up three or more of the same kind and score points.",
-      "price": "$5.00",
-      "url": "https://game.giveawayoftheday.com/gem-cascade-io-3d/",
+      "title": "Frozen Kingdom",
+      "description": "Help the young magician in his struggle against the wicked wizard!",
+      "price": "$9.99",
+      "url": "https://game.giveawayoftheday.com/frozen-kingdom-4/",
       "categoryUrl": "https://game.giveawayoftheday.com/",
-      "image": "https://giveawayoftheday.com/wp-content/uploads/2026/12/9a39de3fc775786f83b43e3ec9131fa9.avif"
+      "image": "https://giveawayoftheday.com/wp-content/uploads/2025/12/cfa4796cfa6ed1fb58c51dff6fc5249a.jpeg"
     },
     {
       "category": "android",
@@ -39,12 +39,12 @@
       "category": "iphone",
       "label": "iPhone & iPad App",
       "icon": "📱",
-      "title": "pwSafe 2 - Password Safe",
-      "description": "Manage your passwords and passkeys on iPhone and iPad.",
-      "price": "$2.99",
-      "url": "https://iphone.giveawayoftheday.com/pwsafe-2-password-safe/",
+      "title": "Dino Rush",
+      "description": "Help Dundy the dinosaur make his way through tropical wilderness!",
+      "price": "$1.99",
+      "url": "https://iphone.giveawayoftheday.com/dino-rush-2/",
       "categoryUrl": "https://iphone.giveawayoftheday.com/",
-      "image": "https://iphone.giveawayoftheday.com/wp-content/plugins/gotd_appstore_plugin/images/163/2026/12/938922963_app_icon_big_1798187149.jpg"
+      "image": "https://iphone.giveawayoftheday.com/wp-content/plugins/gotd_appstore_plugin/images/163/2026/12/396101698_app_icon_big_1798280034.jpg"
     }
   ]
 }
