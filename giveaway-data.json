@@ -1,50 +1,50 @@
 {
-  "updatedAt": "2026-12-26T17:41:44Z",
+  "updatedAt": "2026-12-27T18:05:39Z",
   "source": "Giveaway of the Day",
   "items": [
     {
       "category": "windows",
       "label": "Windows Software",
       "icon": "💻",
-      "title": "HT Parental Controls 26.10.28",
-      "description": "Make your child's computer experience healthy and happy!",
-      "price": "$7.50 / month",
-      "url": "https://www.giveawayoftheday.com/ht-parental-controls-26-10-28/",
+      "title": "Turbo Play 3.1014",
+      "description": "All in one content creator: Video editor, Audio editor, Image editor etc.",
+      "price": "$99.00",
+      "url": "https://www.giveawayoftheday.com/turbo-play-3-1014/",
       "categoryUrl": "https://www.giveawayoftheday.com/",
-      "image": "https://giveawayoftheday.com/wp-content/uploads/2025/08/ed3a9191eb029a6753cf178582c8e86d.png"
+      "image": "https://giveawayoftheday.com/wp-content/uploads/2021/05/6f4bcf464ef2f96e5e91210bfb4d1189.png"
     },
     {
       "category": "game",
       "label": "PC Game",
       "icon": "🎮",
-      "title": "Frozen Kingdom",
-      "description": "Help the young magician in his struggle against the wicked wizard!",
+      "title": "Amanda Rose: The Game of Time",
+      "description": "Are you brave enough to walk boldly with Amanda Rose into the unknown?",
       "price": "$9.99",
-      "url": "https://game.giveawayoftheday.com/frozen-kingdom-4/",
+      "url": "https://game.giveawayoftheday.com/amanda-rose-the-game-of-time-4/",
       "categoryUrl": "https://game.giveawayoftheday.com/",
-      "image": "https://giveawayoftheday.com/wp-content/uploads/2025/12/cfa4796cfa6ed1fb58c51dff6fc5249a.jpeg"
+      "image": "https://giveawayoftheday.com/wp-content/uploads/2020/10/f3a9535fe4dd1f04e59f65f8905cbe3c.jpeg"
     },
     {
       "category": "android",
       "label": "Android App",
       "icon": "🤖",
-      "title": "Deals Tracker for eBay PRO - Real Time Alerts",
-      "description": "Track deals for eBay.",
-      "price": "4.99",
-      "url": "https://android.giveawayoftheday.com/deals-tracker-for-ebay-pro-real-time-alerts/",
+      "title": "PDF Reader & Editor (PRO)",
+      "description": "Are you looking for a handy PDF viewer or a PDF converter to convert images into a PDF easily?",
+      "price": "11.99",
+      "url": "https://android.giveawayoftheday.com/pdf-reader-editor-pro/",
       "categoryUrl": "https://android.giveawayoftheday.com/",
-      "image": "https://android.giveawayoftheday.com/wp-content/plugins/gotd_googleplay_plugin/images/2023/12/com.tomlocksapps.dealstracker.ebay.pro_app_icon_1703414768.png"
+      "image": "https://android.giveawayoftheday.com/wp-content/plugins/gotd_googleplay_plugin/images/2026/06/com.pdf.reader.editor.viewer.pro_app_icon_1780827998.png"
     },
     {
       "category": "iphone",
       "label": "iPhone & iPad App",
       "icon": "📱",
-      "title": "Dino Rush",
-      "description": "Help Dundy the dinosaur make his way through tropical wilderness!",
-      "price": "$1.99",
-      "url": "https://iphone.giveawayoftheday.com/dino-rush-2/",
+      "title": "Create Slideshow & video maker",
+      "description": "Create Own Video from image . Edit Image with tools.",
+      "price": "$79.99",
+      "url": "https://iphone.giveawayoftheday.com/create-slideshow-video-maker/",
       "categoryUrl": "https://iphone.giveawayoftheday.com/",
-      "image": "https://iphone.giveawayoftheday.com/wp-content/plugins/gotd_appstore_plugin/images/163/2026/12/396101698_app_icon_big_1798280034.jpg"
+      "image": "https://iphone.giveawayoftheday.com/wp-content/plugins/gotd_appstore_plugin/images/163/2026/12/1210081139_app_icon_big_1798326403.jpg"
     }
   ]
 }
