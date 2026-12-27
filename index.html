@@ -293,6 +293,10 @@ document.addEventListener('DOMContentLoaded',function(){
   .ss-soon{border-radius:14px;padding:16px 14px;min-height:142px;display:flex;flex-direction:column;gap:8px;background:var(--card);border:1.5px dashed var(--line);color:var(--muted)}
   .ss-soon .ss-label{font-family:"Oswald",sans-serif;font-weight:600;font-size:1.12rem;line-height:1.15;color:var(--ink);opacity:.55}
   .ss-soon .ss-tag{margin-top:auto;font-size:.78rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;opacity:.75}
+  .ss-live{text-decoration:none;border-style:solid;border-color:var(--orange);transition:transform .15s ease,box-shadow .15s ease}
+  .ss-live:hover,.ss-live:focus-visible{transform:translateY(-3px);box-shadow:0 12px 26px rgba(0,0,0,.28)}
+  .ss-live .ss-label{opacity:1}
+  .ss-live .ss-tag{color:var(--orange);opacity:1}
   .ss-fine{color:var(--muted);font-size:.9rem;margin:16px 0 0}
   @media(max-width:900px){.ss-layout{grid-template-columns:1fr}.ss-feature{min-height:240px}}
   @media(max-width:640px){.ss-next{grid-template-columns:repeat(2,1fr)}.ss-soon{min-height:118px}}
@@ -371,11 +375,11 @@ document.addEventListener('DOMContentLoaded',function(){
         <div class="ss-soon" aria-hidden="true"><span class="ss-label">Home improvement under $10</span><span class="ss-tag">Coming next</span></div>
         <div class="ss-soon" aria-hidden="true"><span class="ss-label">Outdoor gear under $15</span><span class="ss-tag">Coming next</span></div>
         <div class="ss-soon" aria-hidden="true"><span class="ss-label">Shoes under $15</span><span class="ss-tag">Coming next</span></div>
-        <div class="ss-soon" aria-hidden="true"><span class="ss-label">Tech &amp; gadgets from $3</span><span class="ss-tag">Coming next</span></div>
+        <a class="ss-soon ss-live" href="tech-gadgets.html"><span class="ss-label">Tech &amp; gadgets from $3</span><span class="ss-tag">Shop now →</span></a>
         <div class="ss-soon" aria-hidden="true"><span class="ss-label">Tech under $5</span><span class="ss-tag">Coming next</span></div>
       </div>
     </div>
-    <p class="ss-fine">The big tile opens an Amazon search already filtered to $5 and under. The greyed tiles are what's coming next — they're not links yet. As an Amazon Associate I earn from qualifying purchases.</p>
+    <p class="ss-fine">The big tile and the Tech &amp; gadgets tile open finds pages right here on the site. The greyed tiles are what's coming next — they're not links yet. As an Amazon Associate I earn from qualifying purchases.</p>
   </div>
 </section>
 
