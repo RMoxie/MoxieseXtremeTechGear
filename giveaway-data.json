@@ -1,50 +1,50 @@
 {
-  "updatedAt": "2026-12-27T18:05:39Z",
+  "updatedAt": "2026-12-28T22:32:35Z",
   "source": "Giveaway of the Day",
   "items": [
     {
       "category": "windows",
       "label": "Windows Software",
       "icon": "💻",
-      "title": "Turbo Play 3.1014",
-      "description": "All in one content creator: Video editor, Audio editor, Image editor etc.",
-      "price": "$99.00",
-      "url": "https://www.giveawayoftheday.com/turbo-play-3-1014/",
+      "title": "iDealshare VideoGo (Win&Mac) 6.8.2",
+      "description": "The Best and All-in-one Video Converter, Audio Converter, Player and Editor.",
+      "price": "$59.99",
+      "url": "https://www.giveawayoftheday.com/idealshare-videogo-6-8-2/",
       "categoryUrl": "https://www.giveawayoftheday.com/",
-      "image": "https://giveawayoftheday.com/wp-content/uploads/2021/05/6f4bcf464ef2f96e5e91210bfb4d1189.png"
+      "image": "https://giveawayoftheday.com/wp-content/uploads/2018/10/00e0faaaff3958271883d1c0232029c3.gif"
     },
     {
       "category": "game",
       "label": "PC Game",
       "icon": "🎮",
-      "title": "Amanda Rose: The Game of Time",
-      "description": "Are you brave enough to walk boldly with Amanda Rose into the unknown?",
-      "price": "$9.99",
-      "url": "https://game.giveawayoftheday.com/amanda-rose-the-game-of-time-4/",
+      "title": "Multi Word Search",
+      "description": "Find every hidden word in the letter grid to clear the level.",
+      "price": "$5.00",
+      "url": "https://game.giveawayoftheday.com/multi-word-search/",
       "categoryUrl": "https://game.giveawayoftheday.com/",
-      "image": "https://giveawayoftheday.com/wp-content/uploads/2020/10/f3a9535fe4dd1f04e59f65f8905cbe3c.jpeg"
+      "image": "https://giveawayoftheday.com/wp-content/uploads/2026/12/72968146827c3dce613586a262f7581c.avif"
     },
     {
       "category": "android",
       "label": "Android App",
       "icon": "🤖",
-      "title": "PDF Reader & Editor (PRO)",
-      "description": "Are you looking for a handy PDF viewer or a PDF converter to convert images into a PDF easily?",
-      "price": "11.99",
-      "url": "https://android.giveawayoftheday.com/pdf-reader-editor-pro/",
+      "title": "Blend Photos - Photo Blender",
+      "description": "Photo blender with beautiful effects using Blend Photos.",
+      "price": "$2.99",
+      "url": "https://android.giveawayoftheday.com/blend-photos-photo-blender/",
       "categoryUrl": "https://android.giveawayoftheday.com/",
-      "image": "https://android.giveawayoftheday.com/wp-content/plugins/gotd_googleplay_plugin/images/2026/06/com.pdf.reader.editor.viewer.pro_app_icon_1780827998.png"
+      "image": "https://android.giveawayoftheday.com/wp-content/plugins/gotd_googleplay_plugin/images/2023/10/com.tapuniverse.blendphotos_app_icon_1697450289.jpeg"
     },
     {
       "category": "iphone",
       "label": "iPhone & iPad App",
       "icon": "📱",
-      "title": "Create Slideshow & video maker",
-      "description": "Create Own Video from image . Edit Image with tools.",
-      "price": "$79.99",
-      "url": "https://iphone.giveawayoftheday.com/create-slideshow-video-maker/",
+      "title": "Teach Me Time",
+      "description": "The most comprehensive app for Teaching How to Read and Tell Time.",
+      "price": "$1.99",
+      "url": "https://iphone.giveawayoftheday.com/teach-me-time/",
       "categoryUrl": "https://iphone.giveawayoftheday.com/",
-      "image": "https://iphone.giveawayoftheday.com/wp-content/plugins/gotd_appstore_plugin/images/163/2026/12/1210081139_app_icon_big_1798326403.jpg"
+      "image": "https://iphone.giveawayoftheday.com/wp-content/plugins/gotd_appstore_plugin/images/163/2026/12/959979385_app_icon_big_1798442535.jpg"
     }
   ]
 }
