@@ -298,6 +298,16 @@ document.addEventListener('DOMContentLoaded',function(){
   .ss-live .ss-label{opacity:1}
   .ss-live .ss-tag{color:var(--orange);opacity:1}
   .ss-fine{color:var(--muted);font-size:.9rem;margin:16px 0 0}
+
+  /* Dec 29, 2026 — real product pictures in every Simple Shopping tile (Moxie: text-only tiles looked empty next to the lane photos) */
+  .ss-feature-pics{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;width:100%;margin-top:6px}
+  .ss-feature-pics img{width:100%;height:112px;object-fit:contain;background:#fff;border-radius:14px;padding:8px;box-sizing:border-box}
+  .ss-soon{padding:0;overflow:hidden;min-height:212px}
+  .ss-pic{display:block;height:104px;background:#fff}
+  .ss-pic img{width:100%;height:100%;object-fit:contain;padding:8px;box-sizing:border-box;display:block}
+  .ss-soon .ss-label{padding:2px 14px 0}
+  .ss-soon .ss-tag{padding:0 14px 14px}
+  @media(max-width:640px){.ss-soon{min-height:196px}.ss-pic{height:88px}.ss-feature-pics img{height:92px}}
   @media(max-width:900px){.ss-layout{grid-template-columns:1fr}.ss-feature{min-height:240px}}
   @media(max-width:640px){.ss-next{grid-template-columns:repeat(2,1fr)}.ss-soon{min-height:118px}}
 </style>
@@ -368,18 +378,19 @@ document.addEventListener('DOMContentLoaded',function(){
         <span class="ss-kicker">First up</span>
         <span class="ss-label">$5 and under finds</span>
         <span class="ss-sub">Everyday bargains, all five bucks or less — 50 finds to poke through.</span>
+        <span class="ss-feature-pics" aria-hidden="true"><img src="https://m.media-amazon.com/images/I/61sj8DcA5KL._AC_SL500_.jpg" alt="" decoding="async"><img src="https://m.media-amazon.com/images/I/71ESs4YCAxL._AC_SL500_.jpg" alt="" decoding="async"><img src="https://m.media-amazon.com/images/I/61rz44DLvJL._AC_SL500_.jpg" alt="" decoding="async"></span>
         <span class="ss-pill">Shop now</span>
       </a>
       <div class="ss-next">
-        <a class="ss-soon ss-live" href="car-essentials.html"><span class="ss-label">Car essentials under $5</span><span class="ss-tag">Shop now →</span></a>
-        <a class="ss-soon ss-live" href="home-improvement.html"><span class="ss-label">Home improvement under $10</span><span class="ss-tag">Shop now →</span></a>
-        <a class="ss-soon ss-live" href="outdoor-gear.html"><span class="ss-label">Outdoor gear under $15</span><span class="ss-tag">Shop now →</span></a>
-        <a class="ss-soon ss-live" href="shoes-under-15.html"><span class="ss-label">Shoes under $15</span><span class="ss-tag">Shop now →</span></a>
-        <a class="ss-soon ss-live" href="tech-gadgets.html"><span class="ss-label">Tech &amp; gadgets from $3</span><span class="ss-tag">Shop now →</span></a>
-        <a class="ss-soon ss-live" href="tech-under-5.html"><span class="ss-label">Tech under $5</span><span class="ss-tag">Shop now →</span></a>
-        <a class="ss-soon ss-live" href="camera-under-15.html"><span class="ss-label">Camera under $15</span><span class="ss-tag">Shop now →</span></a>
-        <a class="ss-soon ss-live" href="tools-under-5.html"><span class="ss-label">Tools under $5</span><span class="ss-tag">Shop now →</span></a>
-        <a class="ss-soon ss-live" href="toys-hobby-under-15.html"><span class="ss-label">Toys &amp; hobby finds under $15</span><span class="ss-tag">Shop now →</span></a>
+        <a class="ss-soon ss-live" href="car-essentials.html"><span class="ss-pic"><img src="https://m.media-amazon.com/images/I/71+vADqadiL._AC_SL500_.jpg" alt="Little Trees Black Ice car air fresheners" decoding="async"></span><span class="ss-label">Car essentials under $5</span><span class="ss-tag">Shop now →</span></a>
+        <a class="ss-soon ss-live" href="home-improvement.html"><span class="ss-pic"><img src="https://m.media-amazon.com/images/I/41USDajJAGL._AC_SL500_.jpg" alt="WORKPRO pink tape measure" decoding="async"></span><span class="ss-label">Home improvement under $10</span><span class="ss-tag">Shop now →</span></a>
+        <a class="ss-soon ss-live" href="outdoor-gear.html"><span class="ss-pic"><img src="https://m.media-amazon.com/images/I/711vqpOBuiL._AC_SL500_.jpg" alt="Blukar rechargeable headlamps" decoding="async"></span><span class="ss-label">Outdoor gear under $15</span><span class="ss-tag">Shop now →</span></a>
+        <a class="ss-soon ss-live" href="shoes-under-15.html"><span class="ss-pic"><img src="https://m.media-amazon.com/images/I/61nPKXN2RNL._AC_SL500_.jpg" alt="WHITIN cushioned slide sandals" decoding="async"></span><span class="ss-label">Shoes under $15</span><span class="ss-tag">Shop now →</span></a>
+        <a class="ss-soon ss-live" href="tech-gadgets.html"><span class="ss-pic"><img src="https://m.media-amazon.com/images/I/41OpUokgCyL._AC_SL500_.jpg" alt="UGREEN USB-C cable with LED display" decoding="async"></span><span class="ss-label">Tech &amp; gadgets from $3</span><span class="ss-tag">Shop now →</span></a>
+        <a class="ss-soon ss-live" href="tech-under-5.html"><span class="ss-pic"><img src="https://m.media-amazon.com/images/I/61VTqazgSdL._AC_SL500_.jpg" alt="Magnetic watch charger cable" decoding="async"></span><span class="ss-label">Tech under $5</span><span class="ss-tag">Shop now →</span></a>
+        <a class="ss-soon ss-live" href="camera-under-15.html"><span class="ss-pic"><img src="https://m.media-amazon.com/images/I/617FLchcfbL._AC_SL500_.jpg" alt="Sensyne selfie stick tripod" decoding="async"></span><span class="ss-label">Camera under $15</span><span class="ss-tag">Shop now →</span></a>
+        <a class="ss-soon ss-live" href="tools-under-5.html"><span class="ss-pic"><img src="https://m.media-amazon.com/images/I/81-H+yuvmFL._AC_SL500_.jpg" alt="Locking angle finder ruler" decoding="async"></span><span class="ss-label">Tools under $5</span><span class="ss-tag">Shop now →</span></a>
+        <a class="ss-soon ss-live" href="toys-hobby-under-15.html"><span class="ss-pic"><img src="https://m.media-amazon.com/images/I/51L7+bXOToL._AC_SL500_.jpg" alt="LEGO City police motorcycle set" decoding="async"></span><span class="ss-label">Toys &amp; hobby finds under $15</span><span class="ss-tag">Shop now →</span></a>
       </div>
     </div>
     <p class="ss-fine">Every tile opens a finds page right here on the site — you only head to Amazon when you spot something you want. As an Amazon Associate I earn from qualifying purchases.</p>
