@@ -2880,5 +2880,37 @@
     "tech-gifts-under-50.html": [
       "https://www.amazon.com/dp/B00TP1C51M?tag=rmoxie-20"
     ]
+  },
+  "2026-12-30": {
+    "ai-hardware.html": [
+      "https://www.amazon.com/dp/B0FRRN3P4B?tag=rmoxie-20"
+    ],
+    "automotive-emergency.html": [
+      "https://www.amazon.com/dp/B00I4E91GI?tag=rmoxie-20",
+      "https://www.amazon.com/dp/B0D2KN7ZBN?tag=rmoxie-20"
+    ],
+    "best-usb-c-docks-dual-monitors.html": [
+      "https://www.amazon.com/dp/B0DB218TCK?tag=rmoxie-20"
+    ],
+    "camping-outdoors-equipment.html": [
+      "https://www.amazon.com/dp/B0BDHBBXWW?tag=rmoxie-20"
+    ],
+    "drones.html": [
+      "https://www.amazon.com/dp/B0FJ1QH15P?tag=rmoxie-20",
+      "https://www.amazon.com/dp/B0HFTH8BSR?tag=rmoxie-20",
+      "https://www.amazon.com/dp/B0D236DGZP?tag=rmoxie-20",
+      "https://www.amazon.com/dp/B0BL6VJSPD?tag=rmoxie-20"
+    ],
+    "ebike-gear.html": [
+      "https://www.amazon.com/dp/B0DTDZNBMJ?tag=rmoxie-20",
+      "https://www.amazon.com/dp/B0H1BQTRJ6?tag=rmoxie-20",
+      "https://www.amazon.com/dp/B0G1MG14W9?tag=rmoxie-20"
+    ],
+    "scuba-diving/index.html": [
+      "https://www.amazon.com/dp/B07VWM87QR?tag=rmoxie-20"
+    ],
+    "storage-gear/index.html": [
+      "https://www.amazon.com/dp/B07VP5WG78?tag=rmoxie-20"
+    ]
   }
 }
