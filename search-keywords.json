@@ -2172,5 +2172,28 @@
    "craft kits",
    "simple shopping"
   ]
+ },
+ {
+  "title": "Pet Supplies",
+  "url": "/pet-supplies.html",
+  "description": "Plain pet supplies for dogs and cats: Purina ONE Chicken & Rice Formula Dry Dog Food, 8 lb Bag; Fresh Step Extreme Clump Multi Cat Clumping Cat Litter, 14 lb; Nutro Crunchy Dog Treats with Real Mixed Berries, 10 oz; Temptations Classic Crunchy and Soft Cat Treats, Seafood Medley, 16 oz; Amazon Basics Dog Poop Bags with Dispenser and Leash Clip, Unscented, 600 Count; Amazon Basics Stainless Steel Non-Skid Dog Bowls, 38 oz, 2-Pack; Burt's Bees for Pets Oatmeal Dog Shampoo, 16 fl oz; Hertzko Self Cleaning Slicker Brush for Dogs and Cats, Regular (Purple) and more everyday pet basics, no gadgets.",
+  "keywords": [
+   "pet supplies",
+   "dog food",
+   "cat food",
+   "kitty litter",
+   "cat litter",
+   "dog treats",
+   "cat treats",
+   "poop bags",
+   "waste bags",
+   "pet bowls",
+   "dog shampoo",
+   "pet brush",
+   "dog leash",
+   "dog collar",
+   "litter box",
+   "cat scratcher"
+  ]
  }
 ]
