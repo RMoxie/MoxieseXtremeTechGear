@@ -1,28 +1,28 @@
 {
-  "updatedAt": "2026-12-30T19:37:16Z",
+  "updatedAt": "2026-12-31T19:54:28Z",
   "source": "Giveaway of the Day",
   "items": [
     {
       "category": "windows",
       "label": "Windows Software",
       "icon": "💻",
-      "title": "freeTunes 5",
-      "description": "The Complete Solution for Your Digital Music Collection!",
-      "price": "$33.00",
-      "url": "https://www.giveawayoftheday.com/freetunes-5/",
+      "title": "iReaShare Data Wipe 2.0.32",
+      "description": "Secure and permanent removal of files and folders.",
+      "price": "$14.95",
+      "url": "https://www.giveawayoftheday.com/ireashare-data-wipe-2-0-32-2/",
       "categoryUrl": "https://www.giveawayoftheday.com/",
-      "image": "https://giveawayoftheday.com/wp-content/uploads/2026/12/dfa042eab0fdf8db9150c911ec3c9c0d.png"
+      "image": "https://giveawayoftheday.com/wp-content/uploads/2026/04/dde5ef33b24cf4f2b184a1d643d87701.png"
     },
     {
       "category": "game",
       "label": "PC Game",
       "icon": "🎮",
-      "title": "Hexagon io Sort",
-      "description": "Drag colorful stacks from the bottom tray on empty hexagon tiles on the board.",
+      "title": "Gl Jelly Pop",
+      "description": "A bright arcade game about a bouncy jelly ball and colorful jelly blocks.",
       "price": "$5.00",
-      "url": "https://game.giveawayoftheday.com/hexagon-io-sort/",
+      "url": "https://game.giveawayoftheday.com/gl-jelly-pop-2/",
       "categoryUrl": "https://game.giveawayoftheday.com/",
-      "image": "https://giveawayoftheday.com/wp-content/uploads/2026/12/789ce07a065b410a9d2da983147d15e1.avif"
+      "image": "https://giveawayoftheday.com/wp-content/uploads/2026/12/c3dd5adf58d95b9fe1b589be7dfedc36.avif"
     },
     {
       "category": "android",
@@ -39,12 +39,12 @@
       "category": "iphone",
       "label": "iPhone & iPad App",
       "icon": "📱",
-      "title": "Soundbox - Custom Soundboard",
-      "description": "The best customizable iOS soundboard app!",
-      "price": "$0.99",
-      "url": "https://iphone.giveawayoftheday.com/soundbox-custom-soundboard/",
+      "title": "iComics",
+      "description": "iComics is a Universal app designed for iPad, iPhone and iPod touch which allows you to read DRM-free comics.",
+      "price": "$1.99",
+      "url": "https://iphone.giveawayoftheday.com/icomics-2/",
       "categoryUrl": "https://iphone.giveawayoftheday.com/",
-      "image": "https://iphone.giveawayoftheday.com/wp-content/plugins/gotd_appstore_plugin/images/163/2026/12/1512618448_app_icon_big_1798622746.jpg"
+      "image": "https://iphone.giveawayoftheday.com/wp-content/plugins/gotd_appstore_plugin/images/163/2015/05/493845493_app_icon_big_1441382615.jpg"
     }
   ]
 }
