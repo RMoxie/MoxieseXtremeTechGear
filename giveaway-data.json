@@ -1,50 +1,50 @@
 {
-  "updatedAt": "2026-12-31T19:54:28Z",
+  "updatedAt": "2027-01-01T18:21:26Z",
   "source": "Giveaway of the Day",
   "items": [
     {
       "category": "windows",
       "label": "Windows Software",
       "icon": "💻",
-      "title": "iReaShare Data Wipe 2.0.32",
-      "description": "Secure and permanent removal of files and folders.",
-      "price": "$14.95",
-      "url": "https://www.giveawayoftheday.com/ireashare-data-wipe-2-0-32-2/",
+      "title": "HT Work Focus 26.10.31",
+      "description": "Create a distraction-free environment with all in one monitoring & management.",
+      "price": "$7.99 / month",
+      "url": "https://www.giveawayoftheday.com/ht-work-focus-26-10-31/",
       "categoryUrl": "https://www.giveawayoftheday.com/",
-      "image": "https://giveawayoftheday.com/wp-content/uploads/2026/04/dde5ef33b24cf4f2b184a1d643d87701.png"
+      "image": "https://giveawayoftheday.com/wp-content/uploads/2020/12/31e6f2dde2c7f505056ae0a7b912ddab.png"
     },
     {
       "category": "game",
       "label": "PC Game",
       "icon": "🎮",
-      "title": "Gl Jelly Pop",
-      "description": "A bright arcade game about a bouncy jelly ball and colorful jelly blocks.",
+      "title": "Physical Sand io",
+      "description": "Guide falling blocks that crumble into colored sand once they land.",
       "price": "$5.00",
-      "url": "https://game.giveawayoftheday.com/gl-jelly-pop-2/",
+      "url": "https://game.giveawayoftheday.com/physical-sand-io/",
       "categoryUrl": "https://game.giveawayoftheday.com/",
-      "image": "https://giveawayoftheday.com/wp-content/uploads/2026/12/c3dd5adf58d95b9fe1b589be7dfedc36.avif"
+      "image": "https://giveawayoftheday.com/wp-content/uploads/2026/12/5a4b07e53bb471f7397ec85ed7d4ec0b.avif"
     },
     {
       "category": "android",
       "label": "Android App",
       "icon": "🤖",
-      "title": "Strike Royale: Gun Shooter Pro",
-      "description": "Prepare for an adrenaline-fueled mobile gun shooting games experience like never before with Strike Royale.",
-      "price": "0.99",
-      "url": "https://android.giveawayoftheday.com/strike-royale-gun-shooter-pro/",
+      "title": "Word Connect: Crossword",
+      "description": "Welcome to this brand new addictive word connect game!",
+      "price": "2.99",
+      "url": "https://android.giveawayoftheday.com/word-connect-crossword/",
       "categoryUrl": "https://android.giveawayoftheday.com/",
-      "image": "https://android.giveawayoftheday.com/wp-content/plugins/gotd_googleplay_plugin/images/2023/12/com.gemjem.gun.games.shooting.shooter.strike.fps.csgo.combat.sniper.zombie.modern.action.ops_app_icon_1702821985.png"
+      "image": "https://android.giveawayoftheday.com/wp-content/plugins/gotd_googleplay_plugin/images/2024/01/com.crossword.brain.wordgame.puzzle.board.en_app_icon_1706618844.png"
     },
     {
       "category": "iphone",
       "label": "iPhone & iPad App",
       "icon": "📱",
-      "title": "iComics",
-      "description": "iComics is a Universal app designed for iPad, iPhone and iPod touch which allows you to read DRM-free comics.",
-      "price": "$1.99",
-      "url": "https://iphone.giveawayoftheday.com/icomics-2/",
+      "title": "GifJif",
+      "description": "Have you ever wanted to customize your favorite GIFs with your own face?",
+      "price": "$0.99",
+      "url": "https://iphone.giveawayoftheday.com/gifjif/",
       "categoryUrl": "https://iphone.giveawayoftheday.com/",
-      "image": "https://iphone.giveawayoftheday.com/wp-content/plugins/gotd_appstore_plugin/images/163/2015/05/493845493_app_icon_big_1441382615.jpg"
+      "image": "https://iphone.giveawayoftheday.com/wp-content/plugins/gotd_appstore_plugin/images/163/2027/01/1078038667_app_icon_big_1798799052.jpg"
     }
   ]
 }
