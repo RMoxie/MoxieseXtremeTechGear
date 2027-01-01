@@ -2950,5 +2950,36 @@
       "https://www.amazon.com/dp/B097TSN41S?tag=rmoxie-20",
       "https://www.amazon.com/dp/B08DDC36S1?tag=rmoxie-20"
     ]
+  },
+  "2027-01-01": {
+    "ai-hardware.html": [
+      "https://www.amazon.com/dp/B0H46WVQJK?tag=rmoxie-20",
+      "https://www.amazon.com/dp/B0HPYTTTGJ?tag=rmoxie-20"
+    ],
+    "automotive-emergency.html": [
+      "https://www.amazon.com/dp/B07C7K5PHQ?tag=rmoxie-20"
+    ],
+    "drones.html": [
+      "https://www.amazon.com/dp/B0HMR728MW?tag=rmoxie-20",
+      "https://www.amazon.com/dp/B0H7C5FDRY?tag=rmoxie-20",
+      "https://www.amazon.com/dp/B0H87Z6XK1?tag=rmoxie-20",
+      "https://www.amazon.com/dp/B0FS18CVHG?tag=rmoxie-20",
+      "https://www.amazon.com/dp/B0HDRRP2V2?tag=rmoxie-20"
+    ],
+    "gaming-setup.html": [
+      "https://www.amazon.com/dp/B0GFQ25QWY?tag=rmoxie-20"
+    ],
+    "home-safety-security.html": [
+      "https://www.amazon.com/dp/B0GZR52C66?tag=rmoxie-20",
+      "https://www.amazon.com/dp/B0G5WWT1L1?tag=rmoxie-20"
+    ],
+    "scuba-diving/index.html": [
+      "https://www.amazon.com/dp/B0BWLYDJ7R?tag=rmoxie-20"
+    ],
+    "storage-gear/index.html": [
+      "https://www.amazon.com/dp/B0BTV8JGSP?tag=rmoxie-20",
+      "https://www.amazon.com/dp/B0FX814MLW?tag=rmoxie-20",
+      "https://www.amazon.com/dp/B0HWCLXDK4?tag=rmoxie-20"
+    ]
   }
 }
