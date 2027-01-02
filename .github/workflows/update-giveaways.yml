@@ -2,7 +2,7 @@ name: Update daily giveaways
 
 on:
   schedule:
-    - cron: '17 12 * * *' # Daily at 12:17 UTC, after the offers rotate
+    - cron: '09  * * *' # Daily at 12:17 UTC, after the offers rotate
   workflow_dispatch:
 
 permissions:
